@@ -245,7 +245,7 @@ Gentry of Kazusa and Awa. Genji was really a Kazusa gentry, lord of Toke Castle.
 @9563
 Gentry of Shimotsuke. Sukenobu was really a Nasu vassal, one of the Seven Nasu. Joined Hideyoshi's Odawara campaign and kept his lands, and again with the Eastern Army at Sekigahara.
 @9565
-Gentry of Kozuke. Norihiro was really a Kozuke gentry, lord of Iwabitsu Castle. Allied with Uesugi Kenshin against Takeda vassal Sanada Yukitaka, lost, and fled with his son Norimune to Kenshin in Echigo.
+Gentry of Kozuke. Norihiro was really a Kozuke gentry, lord of Iwabitsu Castle. Allied with Uesugi Kenshin against Takeda vassal Sanada Yukitaka, lost, and fled with his son to Kenshin in Echigo.
 @9567
 Gentry of Musashi. Sadahisa was really a Yamanouchi Uesugi vassal and Musashi deputy constable. After their fall he served the Hojo, married his daughter to Ujiyasu's second son Ujiteru as heir and retired.
 @9569
@@ -259,7 +259,7 @@ Gentry of Owari. Sadamune was really an Oda vassal, lord of Okuda Castle. Oda No
 @9577
 Gentry of Mino and Hida. Sadahisa was really a Saito vassal, lord of Komano Castle. Joined the Oda after the Saito fell. Served Oda Nobutaka after Honnoji, then retired to Komano.
 @9579
-Gentry of Ise and Shima. Naomasa was really a Kitabatake vassal, lord of Tamaru Castle. Served Hideyoshi after their fall as aide to his brother-in-law Gamo Ujisato. Western Army at Sekigahara; cut.
+Gentry of Ise and Shima. Naomasa was really a Kitabatake vassal, lord of Tamaru Castle. Served Hideyoshi after their fall as aide to Gamo Ujisato. Western Army at Sekigahara; cut.
 @9581
 Gentry of Kai. Ietsugu was really a Takeda vassal. Served Takeda Yoshinobu and was exiled after his revolt, serving the Hojo. Later returned to the Takeda and is said to have died at Nagashino.
 @9583
@@ -273,7 +273,7 @@ Gentry of southern Echigo. Chikatsuna was really an Uesugi vassal who dealt with
 @9591
 Gentry of Etchu. Masashige was really an Etchu gentry, lord of Yuminosho Castle. Served Kenshin, then Nobunaga after his death. Rejoined the Uesugi after Honnoji, was attacked and lost.
 @9593
-Gentry of Kaga and Noto. Yasutoshi was really Kaga constable, lord of Nonoichi Castle. Attacked by the Ikko, he turned to Mizoe Nagamasa of Echizen Kanatsu, but that castle fell too and he killed himself.
+Gentry of Kaga and Noto. Yasutoshi was really Kaga constable, lord of Nonoichi Castle. Attacked by the Ikko, he turned to Mizoe Nagamasa of Echizen Kanatsu, but it fell too and he killed himself.
 @9595
 Gentry of Echizen and Wakasa. Korinbo was really an Asakura vassal, a name used for generations. Shone in many battles. After their fall he joined Nobunaga, but the Ikko drove him from Echizen.
 @9597
@@ -295,7 +295,7 @@ Gentry of Inaba and Tajima. Takanobu was really a Yamana vassal in Inaba. Castle
 @9613
 Gentry of Izumo and Iwami. Takakane was really an Iwami gentry, lord of Honmyo Castle. Joined the Mori against the Ogasawara of Nuruyu Castle, but later turned on them and was destroyed.
 @9615
-Gentry of Harima. Ujikatsu was really a Harima gentry, lord of Fukunaka Castle. Yielded to Hideyoshi's Harima army and shone in many battles, but fell after joining the Western Army at Sekigahara.
+Gentry of Harima. Ujikatsu was really a Harima gentry, lord of Fukunaka Castle. Yielded to Hideyoshi's Harima army and shone in battle, but fell after joining the West at Sekigahara.
 @9617
 Gentry of Mimasaka. Ujikane was really a Mimasaka local, lord of Kaguraoyama Castle. When the Amago invaded he lost to Harada Tadanaga and fled, but later slew Tadanaga and returned.
 @9619
@@ -333,11 +333,11 @@ Chief of the {02}{0B}{83}, a gentry band. Led an army at nearby daimyo's request
 @9650
 Once a gentry of {02}{0B}G Province, he rose in uprising and became an officer.\n{01}C{B1}%
 @9652
-Saito Dosan's daughter, Nohime. Wed Oda Nobunaga when her father and the Oda made peace. After Honnoji she relied on Nobuo, Nobunaga's second son, and was given Owari estates, called Lady Azuchi.
+Saito Dosan's daughter, Nohime. Wed Oda Nobunaga when her father and the Oda made peace. After Honnoji she relied on Nobunaga's son Nobuo, called Lady Azuchi.
 @9654
 Oda Nobunaga's sister. Wed Asai Nagamasa; after his suicide she returned home. After Honnoji she wed Shibata Katsuie and died with him at Echizen Kitanosho. Said to be peerlessly beautiful.
 @9656
-Oda Nobunaga's daughter. Wed Matsudaira Nobuyasu. She told her father of her husband's misconduct and her mother-in-law Tsukiyama's ties to the Takeda; both were killed by his order. Returned home after.
+Oda Nobunaga's daughter. Wed Matsudaira Nobuyasu. She told her father of her husband's misconduct and her mother-in-law Tsukiyama's ties to the Takeda; both were killed by his order.
 @9658
 Asai Nagamasa's eldest daughter, Yodo-dono. Taken in by Hideyoshi as concubine, bore Hideyori. After Hideyoshi's death she held great power in Osaka Castle. Died with Hideyori at its fall.
 @9660
@@ -363,7 +363,7 @@ Maeda Toshiie's fourth daughter. Adopted by Hideyoshi and wed Ukita Hideie. Afte
 @9680
 Akechi Mitsuhide's third daughter. Baptised Gracia. Wed Hosokawa Tadaoki, who doted on her. Before Sekigahara she refused to be Ishida Mitsunari's hostage and died, run through by a retainer's spear.
 @9682
-Nagao Tamekage's daughter. Wed Nagao Masakage, bore Uesugi Kagekatsu and three more. After he drowned at Nojiri Pond she relied on her brother Kenshin as Sentoin. Kagekatsu became Kenshin's heir.
+Nagao Tamekage's daughter. Wed Nagao Masakage, bore Uesugi Kagekatsu. After he drowned at Nojiri Pond she relied on her brother Kenshin as Sentoin. Kagekatsu became his heir.
 @9684
 Tachibana Dosetsu's daughter. First succeeded her father as lord of Tachibana Castle. Later wed Tachibana Muneshige. Strong-willed. After her husband's fall at Sekigahara she retired to Higo.
 @9686
@@ -371,7 +371,7 @@ Hatakeyama Yoshifusa's daughter. After her sister, Rokkaku Yoshikata's wife, die
 @9688
 Edo Tajima no Kami's daughter. At 13 became Tokugawa Ieyasu's concubine. Foster mother of Tokugawa Yorifusa. Favoured by Ieyasu, she followed him at Sekigahara. Wise and fierce.
 @9690
-Hojo Ujiyasu's daughter. Wed Imagawa Ujizane when the Hojo-Takeda-Imagawa alliance formed, and bore Norimasa. After the Imagawa fell she returned home. After her father died, followed her husband to Ieyasu.
+Hojo Ujiyasu's daughter. Wed Imagawa Ujizane when the Hojo-Takeda-Imagawa alliance formed, and bore Norimasa. After the Imagawa fell she returned home, then followed her husband to Ieyasu.
 @9691
 Adopted daughter of {02}{0C}2.
 @9691.1

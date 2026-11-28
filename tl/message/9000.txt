@@ -501,7 +501,7 @@ Mori Motonari's eighth son. Based at Izumo Suetsugu and took the Suetsugu name. 
 @9014
 Yamato gentry. Muneyoshi's eldest son. Crippled on one side by a gunshot in battle, he spent his life in Yagyu Village. His son Hyogonosuke Toshiyoshi later received Yagyu Shinkage-ryu licence.
 @9016
-Swordsman. Toshikatsu's second son. Got grandfather Muneyoshi's licence, heir of Yagyu Shinkage-ryu. Served Kato Kiyomasa, left after killing a man; later sword instructor to Owari Tokugawa.
+Swordsman. Toshikatsu's second son. Got grandfather Muneyoshi's licence, heir of Yagyu Shinkage-ryu. Served Kato Kiyomasa; later sword instructor to Owari Tokugawa.
 @9018
 Toyotomi vassal. Said to be skilled in provincial rule. Served as aide to Kobayakawa Hideaki but fell out and fled. Western Army at Sekigahara; killed fighting Maeda Toshinaga.
 @9020
@@ -551,9 +551,9 @@ French noble. Fought with Joan of Arc and became Marshal for freeing Orleans. Af
 @9064
 Earl of England. Stripped of his title for breaking the law, he became an outlaw hero in Sherwood Forest. Robbed haughty nobles and gave to the poor.
 @9066
-First emperor of Shu Han. Said to descend from Liu Sheng, Prince Jing of Zhongshan. Raised a volunteer army against the Yellow Turbans, fought on and held one of the Three Kingdoms. Emperor Zhaolie.
+First emperor of Shu Han. Said to descend from Liu Sheng, Prince Jing of Zhongshan. Raised a volunteer army against the Yellow Turbans, fought on and held one of the Three Kingdoms.
 @9068
-Chancellor of Shu Han, called the Sleeping Dragon. Served Liu Bei after three visits, showing great talent in diplomacy and governance. Led six Northern Expeditions, died at Wuzhang Plains. Marquis Zhongwu.
+Chancellor of Shu Han, called the Sleeping Dragon. Served Liu Bei after three visits, showing great talent in diplomacy and governance. Led six Northern Expeditions, died at Wuzhang Plains.
 @9070
 Foremost of Shu Han's Five Tiger Generals. Sworn brother of Liu Bei and Zhang Fei. Valiant, "worth ten thousand troops". Held Jingzhou while Liu Bei took Shu, then was captured and killed by Wu.
 @9072
@@ -621,13 +621,13 @@ Brother of Philip II of Spain. Commander-in-chief at Lepanto, beating the Ottoma
 @9134
 Zenobia, queen of Palmyra in the 3rd century Middle East. Beautiful beyond Cleopatra, and so brave and wise she fought Rome as an equal.
 @9136
-Younger brother of Minamoto no Yoritomo. Shone against the Taira and helped found the Kamakura shogunate. Too successful, he was hunted by Yoritomo who feared his rise, and killed himself in Oshu.
+Younger brother of Minamoto no Yoritomo. Shone against the Taira and helped found the Kamakura shogunate. Hunted by Yoritomo who feared his rise, he killed himself in Oshu.
 @9138
 Retainer of Minamoto no Yoshitsune, valiant. Always at Yoshitsune's side, saving him from many perils. Fell guarding him against Yoritomo's pursuers at Hiraizumi in Oshu.
 @9140
 Chief of the Tatars, a Mongol people. Repeatedly beat Ming armies and besieged Beijing in 1550. Expanded to Qinghai and Tibet and brought Lamaism to Mongolia.
 @9142
-Ming statesman. As chief minister of the Wanli Emperor he ruled alone at home and abroad. Renewed governance with the Single Whip tax law and rebuilt finances; called China's greatest statesman.
+Ming statesman. As chief minister of the Wanli Emperor he ruled alone. Renewed governance with the Single Whip tax law and rebuilt finances.
 @9144
 Ming general. Won merit against the wako pirates, then went north and drove back the Mongols. A fine commander in any field, versed in theory, he left military treatises.
 @9146
@@ -637,7 +637,7 @@ First Ashikaga Shogun. Took Rokuhara Tandai and destroyed the Kamakura Hojo. Lat
 @9150
 8th regent of the Kamakura shogunate. Repelled both Yuan invasions. Strengthened shogunate rule over the west and set up the autocracy of the Hojo main line.
 @9152
-Of the Kammu Taira. Rose in Shimosa and styled himself New Emperor. Sought to conquer the eight Kanto provinces but was slain by Fujiwara no Hidesato sent by the Court. Said to be the Soma ancestor.
+Of the Kammu Taira. Rose in Shimosa and styled himself New Emperor. Sought to conquer the eight Kanto provinces but was slain by Fujiwara no Hidesato. Said to be the Soma ancestor.
 @9154
 Mito retainer, formerly a Kyoto monk. Returned to lay life to serve Tokugawa Mitsukuni. As historian he compiled the Dai Nihon Shi, travelling the land for sources.
 @9156
@@ -667,7 +667,7 @@ Head of the {02}{0B}5 family, who served the Imperial Palace. Often sent as impe
 @9162
 Head of the Kujo, one of the Five Regent Houses that rise to regent and chancellor. Passed from Naotsune to Tanemichi to Kanetaka. Tanemichi studied the classics and wrote Genji commentaries.
 @9164
-Head of the Nijo, one of the Five Regent Houses that rise to regent and chancellor. Passed Tadafusa, Haruyoshi, Akizane, Yasumichi. Tadafusa went to Suo Yamaguchi and was killed by Sue Harukata's troops.
+Head of the Nijo, one of the Five Regent Houses. Passed Tadafusa, Haruyoshi, Akizane, Yasumichi. Tadafusa went to Suo Yamaguchi and was killed by Sue Harukata's troops.
 @9166
 Head of the Konoe, one of the Five Regent Houses that rise to regent and chancellor. Passed Hisamichi, Tanaie, Sakihisa, Nobutada. Sakihisa wandered the land, aiding local culture.
 @9168
@@ -775,7 +775,7 @@ Merchant of Fukuoka. When Shimamura Morizane murdered Ukita Yoshiie, he hid Yosh
 @9366
 Merchant of Fukuoka. Yoemon was really a shipowning merchant of Bingo Onomichi, purveyor to the Mori. Also close to the Mishima Murakami navy.
 @9368
-Merchant of Fukuoka, a market town on the Yoshii River since medieval times. The Bizen constable's seat was near, and many swordsmiths lived there. Kuroda Kanbei's grandfather Shigetaka lived there once.
+Merchant of Fukuoka, a market town on the Yoshii River since medieval times. The Bizen constable's seat was near, and many swordsmiths lived there. Kuroda Kanbei's grandfather lived there once.
 @9384
 Merchant of Susaki. Kisaburo was really an Awaji shipping agent. In Hideyoshi's Korea campaign he was ordered to send a hundred ships to Tsushima Toyosaki for the navy.
 @9386

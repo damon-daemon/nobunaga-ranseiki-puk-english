@@ -147,7 +147,7 @@ Moves a ninja in the field to another province.\n\n* Tips\nA ninja of low abilit
 @5581
 As the provinces you control grow in number, the magistrates per province grow fewer. To run your strategy efficiently across several provinces, create corps and entrust them with rule.
 @5583
-Creates a new corps.\nThe new corps' supplies are levied from the other corps.\n\n* Limits on the command\nThe higher your prestige, the more corps you can create.\nThe 2nd Corps needs prestige 200, the 3rd 300. Up to 8 corps can be created.\nYou cannot create a corps if you have fewer provinces with castles than corps.
+Creates a new corps: a commander and officers who govern some of your provinces for you.\nThe new corps' supplies are levied from the other corps.\n\n* Limits on the command\nThe higher your prestige, the more corps you can create.\nThe 2nd Corps needs prestige 200, the 3rd 300. Up to 8 corps can be created.\nYou cannot create a corps if you have fewer provinces with castles than corps.
 @5584
 * Tips\nThe commander of a new corps is chosen from the officers in the provinces it will govern. <{1B}CRMove{1B}CD> the officer you want as commander into one of those provinces beforehand.\nAn ordinary corps can only be delegated, but under a kin commander its policy can be set to "Direct".\nIf you do not wish to leave things to a commander, make a kin officer the commander.
 @5585

@@ -103,3 +103,11 @@ e6e3978	Load
 # Sortie's 4th tab Confirm and the key bar's Sort were pushed off screen (GitHub issue #4)
 e64ecb0	Daimyo
 e64ecd8	Tribute
+# skill column headers in the sortie / battle officer lists (GitHub #18): squeezed to the minimum and still cut
+# ("Restore Orde", "Flood Contro"); the full names stay in help and messages
+e63e910	Restore
+e63e8f0	Flood
+# key bars running off the right edge (GitHub #19): battle-speed settings (OK outside the frame), sound mode
+# (Back cut): 設定 / 曲切替
+e6e2f00	Set
+e6e2e40	Song

@@ -148,7 +148,6 @@ e6e2e20	Play
 e6e2e28	Stop
 e6e2e30	Help
 e6e2e38	Back
-e6e2e40	Change Song
 e6e2e58	Select
 e6e2e60	Delete
 e6e2e68	Sort
@@ -157,7 +156,6 @@ e6e2e90	Duty
 e6e2e98	Duty Cap
 e6e2ea8	Speech
 e6e2eb8	Mindset
-e6e2f00	Settings
 e6e2f20	Visiting
 e6e2f28	Absent
 e6e2f38	Courtier

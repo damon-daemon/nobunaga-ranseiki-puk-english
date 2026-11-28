@@ -39,11 +39,11 @@ Then let us begin the first council.
 @4500
 {1B}BB%s falls{1B}BD
 @4501
-{1B}BB{02}{0B}{83} commander{02}{0B}2 destroyed{1B}BD
+{1B}BB{02}{0B}{83} commander {02}{0B}2 destroyed{1B}BD
 @4502
-{1B}BB{02}{0B}{83} commander{02}{0B}2 retreats{1B}BD
+{1B}BB{02}{0B}{83} commander {02}{0B}2 retreats{1B}BD
 @4503
-{1B}BBDefender reinforcements{02}{0B}2 arrive{1B}BD
+{1B}BBDefender reinforcements: {02}{0B}2 arrives{1B}BD
 @4504
 {1B}BB{02}{0B}{83} joins the %s side{1B}BD
 @4505
@@ -51,9 +51,9 @@ Then let us begin the first council.
 @4506
 {1B}BBPeace mediation{1B}BD
 @4507
-{1B}BB{02}{0B}{83} unit{02}{0B}2 destroyed{1B}BD
+{1B}BB{02}{0B}{83} unit {02}{0B}2 destroyed{1B}BD
 @4508
-{1B}BB{02}{0B}{83}{02}{0B}2 defects to {02}{0C}{83}{1B}BD
+{1B}BB{02}{0B}{83}'s {02}{0B}2 defects to {02}{0C}{83}{1B}BD
 @4509
 {1B}BB{02}{0B}{83} launches an assault!{1B}BD
 @4510
