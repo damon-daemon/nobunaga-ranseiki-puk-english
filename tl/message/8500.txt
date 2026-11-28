@@ -781,7 +781,7 @@ Tokugawa vassal. Second son of Sakai Tadatsugu, adopted by Honda Tadatsugu. Held
 @8980
 Toyotomi vassal. Western Army at Sekigahara, joined the Ise Anotsu attack. Confined on Koya, then made a 10,000-koku daimyo of Bitchu Asao through Asano Yukinaga's efforts.
 @8982
-Oda vassal, said to be Takigawa Masuuji's son. Adopted by Maeda Toshiie's brother Toshihisa. A ronin styled Kokuzo-in Kotsushi-sai. Answered Uesugi's call for ronin at Sekigahara and fought hard.
+Oda vassal, said to be Takigawa Masuuji's son. Adopted by Maeda Toshiie's brother Toshihisa. A ronin styled Kokuzo-in Kotsushi-sai. Fought hard for the Uesugi at Sekigahara.
 @8984
 Toyotomi vassal. Genai's second son, a devout Christian. Held Tamba Yagami after his father, but went mad and had many retainers kill themselves. Cut and exiled to Oki.
 @8986
@@ -803,7 +803,7 @@ Chikugo gentry, lord of Yanagawa Castle, Akihisa's heir. Served the Otomo. Twice
 @8502
 Chikugo gentry, lord of Yanagawa Castle, Akimori's heir. Aided Ryuzoji Takanobu's Chikugo conquest, then fell out and was summoned to Takanobu's Saga Castle in Hizen and killed.
 @8504
-Chikugo gentry, lord of Takao Castle. Served Ryuzoji Takanobu and led the van against Miike Shigezane. Briefly estranged from Takanobu, soon reconciled. Served in Korea and wrote the "Korai Nikki".
+Chikugo gentry, lord of Takao Castle. Served Ryuzoji Takanobu and led the van against Miike Shigezane. Served in Korea and wrote the "Korai Nikki".
 @8506
 Chikugo gentry, lord of Akashi Castle. Befriended Ryuzoji Iekane when he was exiled from Hizen. In the Ryuzoji succession dispute after Iekane's death backed Takanobu and served him.
 @8508
@@ -813,11 +813,11 @@ Chikugo gentry, lord of Nagaiwa Castle. Kept fighting for the Otomo after Mimika
 @8512
 16th head of the Shoni, lord of Seifukuji Castle in Hizen. Pressed by Ouchi Yoshitaka, made peace and gave up his castle, but Yoshitaka confiscated all his lands, attacked and beat him, and he killed himself.
 @8514
-17th head of the Shoni, Sukemoto's son. Killed Ryuzoji Iekane's kin and sought to recover with eastern Hizen lords' help, but Iekane's great-grandson Takanobu rose, attacked and beat him; he killed himself.
+17th head of the Shoni, Sukemoto's son. Killed Ryuzoji Iekane's kin, but Iekane's great-grandson Takanobu rose and beat him; he killed himself.
 @8516
-Shoni vassal, lord of Seifukuji Castle in Hizen. One of the Nineteen Generals of eastern Hizen who opposed Ryuzoji Takanobu's succession. Killed Ryuzoji vassal Oda Masamitsu, but later became a Ryuzoji vassal.
+Shoni vassal, lord of Seifukuji Castle in Hizen. One of the Nineteen Generals of eastern Hizen who opposed Ryuzoji Takanobu's succession. Killed Oda Masamitsu, but later served the Ryuzoji.
 @8518
-Shoni vassal, lord of Hasuike Castle in Hizen. One of the Nineteen Generals who opposed Takanobu's succession and fought him. After Takanobu returned to Hizen served him and died fighting Egami Taketane.
+Shoni vassal, lord of Hasuike Castle in Hizen. One of the Nineteen Generals who opposed Takanobu's succession. After Takanobu returned to Hizen served him and died fighting Egami Taketane.
 @8520
 Shoni vassal, lord of Mitose Castle in Hizen. Bought a dream of "pillowing on the north mountain, feet in the southern sea" and had good fortune in war. Opposed the Ryuzoji all his life.
 @8522
@@ -831,15 +831,15 @@ Shoni vassal, active in beating the Ouchi at Tadenawate, but Baba Yorichika's pl
 @8530
 Shoni vassal, Iekane's son. When his father withdrew to Chikugo after Baba Yorichika's plot, he set out for Chikuzen with his brothers but was attacked on the way by Kumashiro Katsutoshi and died.
 @8532
-Shoni vassal, Ienori's son. When his grandfather Iekane withdrew to Chikugo, tricked by Baba Yorichika, he visited Shoni Fuyuhisa with his brother Yorizumi to apologise, but was attacked by Baba's men and died.
+Shoni vassal, Ienori's son. When his grandfather Iekane withdrew to Chikugo, tricked by Baba Yorichika, he visited Shoni Fuyuhisa with his brother Yorizumi to apologise, but was attacked and died.
 @8534
 19th head of the Ryuzoji, Chikaie's son. United the Muranaka and Mizugae lines and ruled five provinces and two islands of Kyushu, the "Bear of Hizen". Lost to the Shimazu at Okitanawate and died.
 @8536
 20th head of the Ryuzoji, Takanobu's heir. Led the van of Hideyoshi's Kyushu force and kept his lands. Ill, he handed rule of his domain to vassal Nabeshima Naoshige with Hideyoshi's leave.
 @8538
-Ryuzoji vassal, Chikaie's second son. Founder of the Suko Nabeshima. After the Otomo declined, expanded into Buzen and ran its government, subduing its lords and aiding his brother Takanobu's growth.
+Ryuzoji vassal, Chikaie's second son. Founder of the Suko Nabeshima. After the Otomo declined, expanded into Buzen and ran its government, subduing its lords and aiding his brother Takanobu.
 @8540
-Ryuzoji vassal, Chikaie's third son. Founder of the Taku house. Lord of Kajimine Castle in Hizen, guarding against the Arima and Matsuura of western Hizen. Greatly aided his brother Takanobu's rise in Hizen.
+Ryuzoji vassal, Chikaie's third son. Founder of the Taku house. Lord of Kajimine Castle in Hizen, guarding against the Arima and Matsuura of western Hizen. Greatly aided his brother Takanobu's rise.
 @8542
 17th head of the Ryuzoji. After his father Ienori's death succeeded the main Muranaka Ryuzoji. Given lands in Hizen by Shoni vassal Chiba Tanekatsu and also by Otomo Yoshiakira.
 @8544
@@ -847,9 +847,9 @@ Ryuzoji vassal, Chikaie's third son. Founder of the Taku house. Lord of Kajimine
 @8546
 Ryuzoji vassal, Tanehisa's second son. Followed Takanobu after he united the Muranaka and Mizugae. Won merit against the Shoni. Later went to Higo and fought the northbound Shimazu.
 @8548
-Ryuzoji vassal. At Tadenawate, wearing a red-bear-hair headdress and a demon mask, led his troops into the Ouchi flank and saved lord Iekane from peril. Iekane rewarded him with land after the battle.
+Ryuzoji vassal. At Tadenawate, wearing a red-bear-hair headdress and a demon mask, led his troops into the Ouchi flank and saved lord Iekane from peril. Rewarded with land after the battle.
 @8550
-Ryuzoji vassal, Kiyohisa's son. At Tadenawate with his father saved the Ryuzoji, then married Ryuzoji Ienori's daughter. Later remarried Takanobu's mother, the nun Keigin-ni, deepening ties with the lord.
+Ryuzoji vassal, Kiyohisa's son. At Tadenawate with his father saved the Ryuzoji, then married Ryuzoji Ienori's daughter. Later wed Takanobu's mother, the nun Keigin-ni.
 @8552
 Ryuzoji vassal, Kiyofusa's son. A wise and brave general who helped the house grow. Guarded lord Masaie and ran the government. Joined the East at Sekigahara and gained control of Hizen.
 @8554
@@ -859,25 +859,25 @@ Ryuzoji vassal, one of the Four Guardians. At Okitanawate, hearing lord Takanobu
 @8558
 Ryuzoji vassal, said to be one of the Four Guardians. At Okitanawate, told of Takanobu's death, dressed like Takanobu and charged the enemy camp, dying there.
 @8560
-Ryuzoji vassal, said to be one of the Four Guardians. At Okitanawate, hearing of Takanobu's death, helped Nabeshima Naoshige escape before charging the enemy. Whether he lived or died is unclear.
+Ryuzoji vassal, said to be one of the Four Guardians. At Okitanawate, hearing of Takanobu's death, helped Nabeshima Naoshige escape before charging the enemy. Fate unclear.
 @8562
-Ryuzoji vassal, one of the Four Guardians. Slew the Otomo commander at Imayama. At Okitanawate served as war magistrate and, hearing of Takanobu's death, charged the enemy camp and died.
+Ryuzoji vassal, one of the Four Guardians. Slew the Otomo commander at Imayama. At Okitanawate, hearing of Takanobu's death, charged the enemy camp and died.
 @8564
 Ryuzoji vassal, one of the Four Guardians. Active at Imayama; Takanobu gave him the name Hyakubu, "worth a hundred". At Okitanawate guarded Takanobu and died.
 @8566
 Ryuzoji vassal, a brave general who won many merits; Hideyoshi acknowledged his valour. Later served Nabeshima, lords of Saga in Hizen, working on civil engineering and irrigation.
 @8568
-Hizen gentry, lord of Hirado Castle. Served the Ouchi and took a character of lord Yoshioki's name. The Matsuura descend from the Saga Genji Watanabe: Watanabe Hisashi settled in Matsuura District, Hizen.
+Hizen gentry, lord of Hirado Castle. Served the Ouchi and took a character of lord Yoshioki's name. The Matsuura descend from the Saga Genji Watanabe, who settled in Matsuura District, Hizen.
 @8570
 Hizen gentry, lord of Hirado Castle, Okinobu's son. Traded with the Nanban from Hirado port. Grew rich and powerful, but later lost to Ryuzoji Takanobu and submitted to him.
 @8572
-Hizen gentry, lord of Hirado Castle, Takanobu's son. Joined Hideyoshi's Kyushu campaign. Worked to bring Chinese and Nanban ships to port, trading overseas. Joined the East at Sekigahara and kept his lands.
+Hizen gentry, lord of Hirado Castle, Takanobu's son. Joined Hideyoshi's Kyushu campaign. Brought Chinese and Nanban ships to port, trading overseas. Joined the East at Sekigahara and kept his lands.
 @8574
 Matsuura vassal. When a succession dispute broke out after lord Okinobu's death, he suppressed the opposition and raised Takanobu. Then a chief retainer. Later baptised after his son Yasutsune.
 @8576
 Matsuura vassal, Yasumasa's son. A missionary called him "the most important man after the king (lord Takanobu)". Aided Takanobu, commanding the force against Hata Chikashi. Later baptised.
 @8578
-Matsuura vassal, Yasutsune's son. When Hideyoshi banned missionaries, lord Shigenobu ordered churches destroyed; he told the missionaries he would die a martyr or leave the country and was praised.
+Matsuura vassal, Yasutsune's son. When Hideyoshi banned missionaries, lord Shigenobu ordered churches destroyed; he told the missionaries to die a martyr or leave, and was praised.
 @8580
 Hizen gentry, lord of the Goto Islands. First called himself Uku. Hideyoshi confirmed his lands. Led warships in Korea and fought everywhere, but fell ill and died.
 @8582
@@ -899,9 +899,9 @@ Arima vassal, lord of Suko Takagi Castle in Hizen. Married lord Harusumi's daugh
 @8598
 Arima vassal, lord of Fukae Castle in Hizen. Fought Ryuzoji Takanobu with lord Harunobu, then joined Takanobu, bringing peace between the Arima and Ryuzoji. Died at Okitanawate.
 @8600
-Arima vassal, lord of Fukae Castle in Hizen. Later joined Ryuzoji Takanobu. When the Arima attacked his castle, the Ryuzoji helped repel them. After Takanobu died at Okitanawate he took the name Fukae.
+Arima vassal, lord of Fukae Castle in Hizen. Later joined Ryuzoji Takanobu. When the Arima attacked his castle, the Ryuzoji helped repel them. Took the name Fukae after Takanobu's death.
 @8602
-Kikuchi vassal. When lord Yoshitake retook Kumamoto Castle in Higo he joined the Otomo and was rewarded with Kumabe Castle in Higo, ruling Kikuchi District. Later fought and lost to Kumabe Chikanaga.
+Kikuchi vassal. When lord Yoshitake retook Kumamoto Castle in Higo he joined the Otomo and was rewarded with Kumabe Castle, ruling Kikuchi District. Later lost to Kumabe Chikanaga.
 @8604
 Ryuzoji vassal, lord of Kumabe Castle in Higo, Chikaie's son. Suspected of disloyalty, his hostage was killed and he joined the Shimazu. Not restored after the Kyushu campaign, he lived in Osaka.
 @8606
@@ -909,7 +909,7 @@ Kikuchi vassal, lord of Kumamoto Castle in Higo. Became Yoshitake's elder after 
 @8608
 Kikuchi vassal, lord of Kumamoto Castle in Higo, Chikakazu's grandson. At the Nikai Kuzure Incident rallied anti-Otomo forces against the Otomo but lost and fell.
 @8610
-Kikuchi vassal, lord of Nagano Castle in Higo. After the Kikuchi fell joined the Ryuzoji. Yielded to Hideyoshi's Kyushu force, but resisted Sassa Narimasa's survey with the Higo gentry uprising and was killed.
+Kikuchi vassal, lord of Nagano Castle in Higo. After the Kikuchi fell joined the Ryuzoji. Yielded to Hideyoshi's Kyushu force, but resisted Sassa Narimasa's survey and was killed.
 @8612
 Kikuchi vassal. When lord Yoshitake retook Kumamoto Castle in Higo he joined the Otomo and was rewarded with Kumamoto Castle, ruling Akita and Takuma Districts. Later lost in Hizen.
 @8614
@@ -917,7 +917,7 @@ Otomo vassal, lord of Kumamoto Castle in Higo, Chikafuyu's heir. After the Otomo
 @8616
 Shimazu vassal, lord of Kumamoto Castle in Higo, Chikafuyu's second son. Beat the Ryuzoji, but yielded to Hideyoshi's Kyushu force and kept his lands. Took no part in the Higo gentry uprising.
 @8618
-Higo gentry, lord of Iwao Castle. Briefly driven out by his brother Koretaka, regained the post of Aso chief priest with vassal Kai Chikanobu's help. Presented imperial repair funds and welcomed an envoy.
+Higo gentry, lord of Iwao Castle. Briefly driven out by his brother Koretaka, regained the post of Aso chief priest with vassal Kai Chikanobu's help. Presented imperial repair funds.
 @8620
 Higo gentry, lord of Iwao Castle, Koretoyo's son. Aso chief priest and Otomo ally. With vassal Kai Chikanao negotiated peace with the Ryuzoji and Shimazu, keeping his domain.
 @8622
@@ -935,23 +935,23 @@ Higo gentry, lord of Takamori Castle. Refused persuasion from the Aso and Shimaz
 @8634
 Sengoku daimyo of Higo. With Kikuchi Yoshitake and others formed an anti-Otomo league. Purged vassals suspected of treason and produced silver in his domain, laying the base of Sagara rule.
 @8636
-Sagara vassal, lord of Kamimura Castle in Higo. Helped lord Yoshishige on promise his son Haruhiro would be heir. A hidden power in Yoshishige's government, he murdered his brother and brother-in-law to secure it.
+Sagara vassal, lord of Kamimura Castle in Higo. Helped lord Yoshishige on promise his son Haruhiro would be heir. A hidden power in government, he murdered his brother and brother-in-law.
 @8638
-Sengoku daimyo of Higo, lord of Furufumoto Castle, Kamimura Yorioki's son. Adopted by Sagara Yoshishige and succeeded. Traded with Ming China and drew up the "Sagara Code" to strengthen his rule.
+Sengoku daimyo of Higo, lord of Furufumoto Castle, Kamimura Yorioki's son. Adopted by Sagara Yoshishige and succeeded. Traded with Ming China and drew up the "Sagara Code".
 @8640
 Sengoku daimyo of Higo, lord of Hitoyoshi Castle, Haruhiro's son. Guided by his grandfather Kamimura Yorioki. Survived two civil wars and expanded, but yielded to the Shimazu and died fighting the Aso.
 @8642
 Lord of Hitoyoshi domain in Higo, Yoshihi's second son. Succeeded when his brother Tadafusa died young. Surrendered to Hideyoshi. At Sekigahara dealt with the East at Ogaki, keeping his lands.
 @8644
-Sagara vassal, lord of Kamimura Castle in Higo, Yorioki's second son. After his father's death he and two brothers rebelled against nephew Yoshiharu, lost and fled to Satsuma. Lured back by a plot and killed.
+Sagara vassal, lord of Kamimura Castle in Higo, Yorioki's second son. After his father's death he and two brothers rebelled against nephew Yoshiharu, lost and fled to Satsuma. Killed.
 @8646
-Sagara vassal, Yorioki's brother. Arranged the alliance of Yorioki and lord Yoshishige and joined the government. Highly trusted, he was killed by his brother, who feared his power. Many curses followed.
+Sagara vassal, Yorioki's brother. Arranged the alliance of Yorioki and lord Yoshishige and joined the government. Highly trusted, he was killed by his brother, who feared his power.
 @8648
 Sagara vassal, lord of Oka Castle in Higo. Able and talented, trusted by the vassals. On rumour of treason he fled and fought his house, but lost and died of illness in exile. Curses reportedly followed.
 @8650
 Sagara vassal, captain of the Okuchi Castle garrison in Satsuma. Never fell behind in the Shimazu wars. Shimazu Yoshihiro is said to have escaped danger once through a retainer's sacrifice.
 @8652
-Sagara vassal, brave and active everywhere. At the siege of Minamata Castle in Higo exchanged renga with enemy general Niiro Tadamoto. After Yoshihi's death guarded young Yorifusa with Fukami Nagatomo.
+Sagara vassal, brave and active everywhere. At the siege of Minamata Castle in Higo exchanged renga with enemy general Niiro Tadamoto. After Yoshihi's death guarded young Yorifusa.
 @8654
 Sagara vassal, Yoriyasu's son. At Sekigahara had lord Yorifusa deal with the East, preserving the house. Later chief elder, but his arbitrary conduct led to exile in Tsugaru.
 @8656
@@ -963,7 +963,7 @@ Sagara vassal, lord of Ohata Castle on the Satsuma-Higo border. Bold, he hunted 
 @8662
 Sagara vassal. Got the Shimazu to recognise Tadafusa, son of the slain Yoshihi, and cleared a misunderstanding by going to Kyoto during the Higo uprising. Active in diplomacy, preserving the house.
 @8664
-Sagara vassal. Studied swordsmanship under Kamiizumi Nobutsuna and founded Shinkage Taisha-ryu. Blamed for a defeat by the Shimazu, he lay low, then returned as sword instructor and worked on reclamation.
+Sagara vassal. Studied swordsmanship under Kamiizumi Nobutsuna and founded Shinkage Taisha-ryu. Blamed for a defeat by the Shimazu, he lay low, then returned as sword instructor.
 @8666
 Sengoku daimyo of Hyuga. His father Sukekuni died fighting the Shimazu at Obi Castle in Hyuga, so he succeeded. Made peace when Shimazu Tadamasa took Mimata-in in Osumi in exchange for Obi.
 @8668
@@ -975,7 +975,7 @@ Ito vassal, Yoshimasu's son. Relied on Otomo Sorin with his grandfather Yoshisuk
 @8674
 Toyotomi vassal, Yoshisuke's son. Guided Hideyoshi's Kyushu force and recovered his old Obi in Hyuga. Served in Korea. Joined the East at Sekigahara but died of illness after the war.
 @8676
-Lord of Obi domain in Hyuga, Suketake's son. Joined the East at Sekigahara with his father and fought Takahashi Mototane and the Shimazu. Held Hyuga Obi, 36,000 koku. Carried out surveys and reclamation.
+Lord of Obi domain in Hyuga, Suketake's son. Joined the East at Sekigahara with his father and fought Takahashi Mototane and the Shimazu. Held Hyuga Obi, 36,000 koku. Carried out surveys.
 @8678
 Ito vassal, said to be Yoshisuke's brother-in-law, a wise and brave general. Commanded at Kizakihara but lost to the outnumbered Shimazu's harassment and surprise attacks, and died.
 @8680
@@ -991,10 +991,10 @@ Ito vassal. After the house fell relied on Otomo vassal Saeki Korenori. Held Kor
 @8690
 Hyuga gentry, lord of Shonai. Served the Shimazu and fought the Ito and Kimotsuki. Yielded to Hideyoshi's Kyushu force and kept his lands. Later transferred to Miyanojo in Satsuma.
 @8692
-Sengoku daimyo of Osumi, lord of Takayama Castle. Built the Kimotsuki's largest domain. Married Shimazu Tadayoshi's daughter but later fought his son Takahisa. Killed himself on hearing his castle had fallen.
+Sengoku daimyo of Osumi, lord of Takayama Castle. Built the Kimotsuki's largest domain. Married Shimazu Tadayoshi's daughter but later fought his son Takahisa. Killed himself when his castle fell.
 @8694
-Sengoku daimyo of Osumi, lord of Takayama Castle, Kanetsugu's son. Allied with the Ito, attacked Obi Castle in Hyuga and drove out Shimazu Tadachika. Aided Ijichi Shigeoki and fought the Shimazu all his life.
+Sengoku daimyo of Osumi, lord of Takayama Castle, Kanetsugu's son. Allied with the Ito, attacked Obi Castle in Hyuga and drove out Shimazu Tadachika. Fought the Shimazu all his life.
 @8696
 Sengoku daimyo of Osumi, lord of Takayama Castle, Kanetsugu's son. Succeeded after his brother Yoshikane died. Allied with the Ito against the Shimazu, so his mother and vassals expelled him.
 @8698
-Sengoku daimyo of Osumi, lord of Takayama Castle, Kanetsugu's son. Succeeded when his second brother Kaneaki was expelled, but lost to the Shimazu attack and surrendered his lands. Died at Sekigahara.
+Sengoku daimyo of Osumi, lord of Takayama Castle, Kanetsugu's son. Succeeded when brother Kaneaki was expelled, but lost to the Shimazu and surrendered. Died at Sekigahara.

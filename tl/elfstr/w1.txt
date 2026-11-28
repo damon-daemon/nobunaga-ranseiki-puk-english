@@ -209,11 +209,9 @@ e63e8d0	Poach
 e63e8d8	Diplomacy
 e63e8e0	Survey
 e63e8e8	Trade
-e63e8f0	Flood Control
 e63e8f8	Tea
 e63e900	Recovery
 e63e908	Swordsman
-e63e910	Restore Order
 e63e918	Rally
 e63e920	Capture
 e63e928	Flee

@@ -349,7 +349,7 @@ Invade another power
 @2801
 Form new corps and transport supplies
 @2802
-Form a new corps
+Form a new corps to govern some of your provinces
 @2803
 Change the provinces each corps rules
 @2804

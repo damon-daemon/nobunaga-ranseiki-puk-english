@@ -501,7 +501,7 @@ Yamana Suketoyo
 @7500
 Kiso Valley gentry in Shinano. Yoshiyasu's heir. Married Takeda Shingen's daughter. Later went over to Nobunaga, causing the Takeda's fall. After Honnoji joined Ieyasu and was moved to Shimosa.
 @7502
-Tokugawa vassal. Yoshimasa's heir. Took the headship at his father's death. Often unruly; dispossessed for killing his uncle Yoshitoyo. Then shaved his head in Kyoto and wandered the provinces.
+Tokugawa vassal. Yoshimasa's heir. Took the headship at his father's death. Often unruly; dispossessed for killing his uncle Yoshitoyo. Then shaved his head and wandered the provinces.
 @7504
 Kiso vassal, styled Mikawa no Kami. Led the Kiso retainers under the Takeda and acted as steward of Kiso, directly governed by the Takeda.
 @7506
@@ -511,9 +511,9 @@ Kiso vassal. Yoshitoki's son. With the East at Sekigahara, pacified Kiso with Ch
 @7510
 Deputy Constable of Echigo. Killed Constable Uesugi Fusayoshi and Kanto Kanrei Uesugi Akisada and took Echigo's rule. Later fell out with Fusayoshi's heir Sadazane, and gentry revolts followed.
 @7512
-Sengoku daimyo of Echigo. Tamekage's heir. Took the headship at his father's death. Sickly and weak in command, he angered his generals; yielded to his brother Kagetora under Uesugi Sadazane's mediation.
+Sengoku daimyo of Echigo. Tamekage's heir. Sickly and weak in command, he angered his generals; yielded to his brother Kagetora under Uesugi Sadazane's mediation.
 @7514
-Sengoku daimyo of Echigo. Tamekage's second son. Received the Kanto Kanrei post and Uesugi name from Uesugi Norimasa. Galloping under his "Bi" banner, he was feared as a war god. The "Dragon of Echigo".
+Sengoku daimyo of Echigo. Tamekage's second son. Received the Kanto Kanrei post and Uesugi name from Uesugi Norimasa. Feared as a war god under his "Bi" banner. The "Dragon of Echigo".
 @7516
 Nagao vassal. Held Ueda Manor in Uonuma. Joined Jojo Sadanori's revolt against his lord. After Sadanori's death and Constable Uesugi Sadazane's death he lost ground and made peace.
 @7518
@@ -527,7 +527,7 @@ Constable of Echigo. Backed by Nagao Tamekage, forced his adoptive father Fusayo
 @7526
 Nephew of Constable Uesugi Sadazane. Rallied the old Uesugi forces. Fought the Nagao at Sanbunichihara, lost thousands killed or captured in a great defeat, and fell.
 @7528
-Nagao vassal. Lord of Minokaburi Castle in Echigo. Aide to his lord Kagetora in government. Rebelled during Kagetora's retirement scare but lost. Served the Takeda afterwards and fell at Temmokuzan in Kai.
+Nagao vassal. Lord of Minokaburi Castle in Echigo. Aide to Kagetora in government. Rebelled during Kagetora's retirement scare but lost. Served the Takeda and fell at Temmokuzan.
 @7530
 Uesugi vassal. Kenshin said "none in the seven districts of Echigo can match him". The house's fiercest general and main Uesugi force. Killed on suspicion of ties to Nobunaga.
 @7532
@@ -537,7 +537,7 @@ Uesugi vassal. Lord of Honjo Castle. Killed his uncle Ogawa Nagasuke, retook his
 @7536
 Uesugi vassal. Lord of Shibata and Ijimino Castles, styled Hoki no Kami. In Jojo Sadanori's revolt against Nagao Tamekage first sided with the Nagao, then turned to Jojo and fought them.
 @7538
-Uesugi vassal. Lord of Shibata and Ijimino Castles. Tsunasada's son. After Jojo Sadanori's revolt, arranged the Jojo-side gentry's return to the Nagao. Sided with Uesugi Kagekatsu in the Otate War.
+Uesugi vassal. Lord of Shibata and Ijimino Castles. Tsunasada's son. After Jojo Sadanori's revolt, arranged the Jojo-side gentry's return to the Nagao. Sided with Kagekatsu in the Otate War.
 @7540
 Uesugi vassal. Sided with Uesugi Kagekatsu in the Otate War and helped win. Resentful of his reward, he rebelled with Nobunaga's backing, held Shibata Castle, lost and killed himself.
 @7542
@@ -551,7 +551,7 @@ Uesugi vassal. Real name Kojima Sadaoki. Served Kenshin as an aide from boyhood.
 @7550
 Uesugi vassal. Shone at Kawanakajima and the siege of Sano Castle in Shimotsuke, called the "Shoki of Echigo". Served Kagekatsu after Kenshin. Selfless and a fine administrator.
 @7552
-Uesugi vassal. Lord of Yoita Castle. Highly trusted by Kenshin, a sharp aide in domestic and foreign affairs. Took a character from Kenshin's old name Kagetora and changed from Sanetsuna to Kagetsuna.
+Uesugi vassal. Lord of Yoita Castle. Highly trusted by Kenshin, a sharp aide in domestic and foreign affairs. Took a character from Kenshin's name Kagetora, becoming Kagetsuna.
 @7554
 Uesugi vassal. Chief elder. Hideyoshi thought highly of him; though a rear vassal, he held Dewa Yonezawa (300,000 koku). With the West at Sekigahara, sent Ieyasu the "Naoe Letter".
 @7556
@@ -559,27 +559,27 @@ Uesugi vassal. Lord of Tochio Castle. Kenshin's aide since he entered Tochio. Ai
 @7558
 Uesugi vassal. Lord of Hirabayashi Castle. Became a retainer after Jojo's revolt. Shone at Kawanakajima and received a commendation. Died of illness besieging Honjo Shigenaga's Honjo Castle.
 @7560
-Uesugi vassal. Lord of Hirabayashi Castle. Katsunaga's son. Received his name from Kenshin. Took the headship at his father's death. Shone crushing Honjo Shigenaga's revolt; given a seat above Shigenaga.
+Uesugi vassal. Lord of Hirabayashi Castle. Katsunaga's son. Received his name from Kenshin. Shone in crushing Honjo Shigenaga's revolt; given a seat above Shigenaga.
 @7562
-Uesugi vassal. Lord of Hirabayashi Castle. Katsunaga's son. Took the headship at his brother Akinaga's death. Shone in crushing the Dewa Sennoku uprising. Died of serious illness in Hideyoshi's Korean campaign.
+Uesugi vassal. Lord of Hirabayashi Castle. Katsunaga's son. Took the headship at his brother Akinaga's death. Crushed the Dewa Sennoku uprising. Died in Korea.
 @7564
 Uesugi vassal. Lord of Mizuhara Hall. Backed Uesugi Kagekatsu in the Otate War. After Kagekatsu's transfer to Aizu, keeper of Inawashiro Castle. Won merit at Osaka; Hidetada gave him a commendation.
 @7566
-Uesugi vassal. Followed Tamekage against Kanto Kanrei Uesugi Akisada, shining in many battles. Briefly turned on his lord but soon returned. Later fought at Kawanakajima and received a commendation.
+Uesugi vassal. Followed Tamekage against Kanto Kanrei Uesugi Akisada, shining in many battles. Briefly turned on his lord but soon returned. Fought at Kawanakajima.
 @7568
 Uesugi vassal. Kenshin's aide. Won merit at Kawanakajima and received the "blood-stained commendation". Backed Uesugi Kagekatsu in the Otate War. Died of illness fighting Shibata Shigeie.
 @7570
-Uesugi vassal. Lord of Yasuda Castle. Followed Nagao Tamekage in Jojo Sadanori's revolt. When Kitajo Takahiro betrayed the house, he reported it to Naoe Kagetsuna and fought Takahiro with Kenshin.
+Uesugi vassal. Lord of Yasuda Castle. Followed Nagao Tamekage against Jojo Sadanori. When Kitajo Takahiro betrayed the house, he reported it to Naoe Kagetsuna and fought Takahiro with Kenshin.
 @7572
-Uesugi vassal. Lord of Yasuda Castle. Kagemoto's son. Lord of Iiyama Castle in Shinano, guarding against the Takeda. Backed Uesugi Kagekatsu in the Otate War, but later killed himself over a reward dispute.
+Uesugi vassal. Lord of Yasuda Castle. Kagemoto's son. Lord of Iiyama Castle in Shinano, guarding against the Takeda. Backed Kagekatsu in the Otate War, but later killed himself over a reward dispute.
 @7574
-Uesugi vassal. Lord of Yasuda Castle. Took the headship when his brother Akimoto killed himself over rewards. Followed Kagekatsu to Aizu as keeper of Nihonmatsu Castle. One of the three Aizu magistrates.
+Uesugi vassal. Lord of Yasuda Castle. Took the headship when his brother Akimoto killed himself over rewards. Followed Kagekatsu to Aizu as keeper of Nihonmatsu Castle. One of three Aizu magistrates.
 @7576
 Uesugi vassal. From Omi. Summoned as a retainer when Kenshin went to Kyoto. Greatly aided the Uesugi conquest of Hokuriku. Later lord of Matsukura Castle in Etchu, fought Nobunaga's army.
 @7578
 Uesugi vassal. Lord of Sakata Castle in Dewa. Followed the house to Aizu as keeper of Shiroishi Castle in Mutsu. While away from his castle at Sekigahara, Date forces attacked and took it.
 @7580
-Uesugi vassal. Backed Uesugi Kagekatsu in the Otate War and became lord of Iiyama Castle in Shinano. Laid out the castle town, founding modern Iiyama. After the move to Aizu, one of the three Aizu magistrates.
+Uesugi vassal. Backed Kagekatsu in the Otate War and became lord of Iiyama Castle in Shinano. Laid out the castle town, founding modern Iiyama. One of the three Aizu magistrates.
 @7582
 Uesugi vassal. Held Hojo (Kurokawa) in Okuyama Manor, Kanbara District. In Jojo Sadanori's revolt first joined Nagao Tamekage, then turned to Jojo. Later returned and had district exemption confirmed.
 @7584
@@ -587,7 +587,7 @@ Uesugi vassal. Lord of Kurotaki Castle. Rebelled against his lord Kagetora, lost
 @7586
 Etchu gentry. Lord of Toyama Castle. Built the Jinbo into Etchu's greatest power, but lost to Uesugi Kenshin and yielded. His house later split, and the Jinbo declined again.
 @7588
-Etchu gentry. Nagamoto's son. Exiled by his father and wandered, then served Nobunaga. Took part in the Etchu campaign, but was attacked by Kojima Motoshige and others, confined in Toyama Castle and fell.
+Etchu gentry. Nagamoto's son. Exiled by his father and wandered, then served Nobunaga. Attacked by Kojima Motoshige and others in the Etchu campaign, confined in Toyama Castle and fell.
 @7590
 Etchu gentry. Nagamoto's son. Took the headship when Naganori was exiled. After his father's death, Kojima Motoshige held real power. Said to have returned the headship when Naganori came back.
 @7592
@@ -595,7 +595,7 @@ Jinbo vassal, of the Jinbo clan. Won merit mending ties with the Echigo Uesugi w
 @7594
 Etchu gentry. Lord of Moriyama Castle. First under the Uesugi, then served Oda vassal Sassa Narimasa. Followed Narimasa to Higo and fought the gentry uprising. After his death served the Tokugawa.
 @7596
-Jinbo vassal. Lord of Hinomiya Castle in Etchu. Joined the Uesugi with his lord Nagamoto and held real power after Nagamoto's death. Confined the returning Jinbo Naganori, helping bring the house down.
+Jinbo vassal. Lord of Hinomiya Castle in Etchu. Joined the Uesugi with his lord Nagamoto and held real power after Nagamoto's death. Confined Jinbo Naganori.
 @7598
 Jinbo vassal. Lord of Ikeda Castle in Etchu. Active against the Ikko uprising and in talks with the Shiina. In the house's strife joined the Takeda side with Jinbo Naganori, fought Kenshin, lost and yielded.
 @7600
@@ -607,11 +607,11 @@ Etchu gentry. Took the headship when his brother Yoshitane fell fighting Nagao T
 @7606
 Etchu gentry. Lord of Matsukura Castle. Adopted Nagao Kagenao, Kenshin's cousin, and allied with Kenshin. Later allied with the Takeda, was attacked by Kenshin and is said to have fallen.
 @7608
-Etchu gentry. Lord of Imaizumi Castle. Took the headship from his adoptive father Yasutane. Beaten by Nobunaga in Etchu, then lost with Uesugi Kagetora in the Otate War and fled; said to have joined the Oda.
+Etchu gentry. Lord of Imaizumi Castle. Took the headship from his adoptive father Yasutane. Beaten by Nobunaga in Etchu, then lost with Kagetora in the Otate War and fled.
 @7610
-Shiina vassal. The Koma were a senior retainer house of the Shiina. Skilled mainly in diplomacy, writing to the Jinbo, local temples and the Noto Hatakeyama. Received a character from his lord Nagatsune.
+Shiina vassal. The Koma were a senior retainer house of the Shiina. Skilled in diplomacy, writing to the Jinbo, local temples and the Noto Hatakeyama. Took a character from his lord Nagatsune.
 @7612
-Constable of Noto. Lord of Nanao Castle. Stabilised Noto with great political skill and made the Hatakeyama prosper. A man of culture versed in renga and Confucianism, he mixed with many nobles and poets.
+Constable of Noto. Lord of Nanao Castle. Stabilised Noto with great political skill and made the Hatakeyama prosper. Versed in renga and Confucianism.
 @7614
 Constable of Noto. Yoshifusa's heir. Lost power in repeated civil wars, letting his chief retainers rise. Regained power with his son Yoshitsuna, but was opposed by the retainers and exiled from Noto.
 @7616
@@ -619,13 +619,13 @@ Constable of Noto. Yoshitsugu's heir. Worked with his father to regain power but
 @7618
 Sengoku daimyo of Noto. Yoshitsuna's heir. After his grandfather Yoshitsugu and father were exiled, the chief retainers installed him as a child. Caught in their factional strife, he was assassinated.
 @7620
-Sengoku daimyo of Noto. Yoshitsuna's son. When brother Yoshinori became head, took the name Nihonmatsu Iga no Kami and aided him. After Yoshinori's strange death took the headship, but died soon after.
+Sengoku daimyo of Noto. Yoshitsuna's son. Aided brother Yoshinori as Nihonmatsu Iga no Kami. After Yoshinori's strange death became head, but soon died.
 @7622
-Uesugi vassal. Hatakeyama Yoshitsugu's second son. Adopted by Kenshin, took the Jojo headship. Fought in Kozuke and Etchu. After Kenshin's death fell out with Kagekatsu, deserted and served the Tokugawa.
+Uesugi vassal. Hatakeyama Yoshitsugu's second son. Adopted by Kenshin, took the Jojo headship. Fought in Kozuke and Etchu. After Kenshin's death fell out with Kagekatsu and served the Tokugawa.
 @7624
 Hatakeyama vassal. One of the Hatakeyama Seven. Shone in crushing the Nukui and Miyake revolt, and as chief retainer held the real power. Later joined Nobunaga and was struck down by Uesugi Kenshin.
 @7626
-Hatakeyama vassal. Tsugutsura's second son. Left the cloth for the headship after his father and brother Tsunatsura died. Joined Nobunaga, held Fukumizu Castle in Noto. Later Maeda Toshiie's yoriki.
+Hatakeyama vassal. Tsugutsura's second son. Left the cloth for the headship when his father and brother died. Joined Nobunaga, held Fukumizu Castle. Later Maeda Toshiie's yoriki.
 @7628
 Hatakeyama vassal. Versed in waka, he won the favour of Yoshifusa. Overthrew the Yusa and held the house's real power, shaking the domain. Later killed by Yoshitsuna, who sought to regain power.
 @7630
@@ -635,19 +635,19 @@ Hatakeyama vassal. Tsugumune's son. Fled after his grandfather Fusasada's death,
 @7634
 Hatakeyama vassal. Deputy Constable of Noto. Active in diplomacy, including with Shogun Ashikaga Yoshiharu. Later fell out with Nuku Fusasada, fought him at Ichinomiya in Hakui and was captured alive.
 @7636
-Hatakeyama vassal. Hidetsugu's son. Lost the power struggle with the Nuku and fled, then made peace and returned. Betrayed the house to the Uesugi and ruled Noto, but with the Oda rise fled and was beheaded.
+Hatakeyama vassal. Hidetsugu's son. Lost the power struggle with the Nuku and fled, then returned. Betrayed the house to the Uesugi and ruled Noto, but fled when the Oda rose and was beheaded.
 @7638
 Hatakeyama vassal. Tsugumitsu's son. Sat on the council of elders. Joined the Uesugi and drove out the Cho. When Oda power came, the Cho attacked him; he fled, was captured and beheaded.
 @7640
-Hatakeyama vassal. Lord of Ikeda Castle in Etchu. Submitted to Uesugi Kenshin's Noto invasion. After Kenshin's death served Sassa Narimasa, followed him to Higo, then retired to Hakui in Noto after his death.
+Hatakeyama vassal. Lord of Ikeda Castle in Etchu. Submitted to Uesugi Kenshin's Noto invasion. After Kenshin's death served Sassa Narimasa, followed him to Higo, then retired to Hakui in Noto.
 @7642
 4th head of the Asakura. Stabilised Echizen with great political skill and brought the Asakura to their height. Pushed into neighbouring Kaga and fought the Ikko uprising. Skilled in verse.
 @7644
 5th head of the Asakura. Takakage's heir. Joined Shogun Ashikaga Yoshiaki and the encirclement of Nobunaga, but lost power. Beaten at Tonezaka and betrayed by kin, he killed himself.
 @7646
-Asakura vassal. Sadakage's second son. Governor of Ono District. Fell out with his brother Takakage, fled to the Wakasa Takeda. Allied with the Hongan-ji against Takakage in vain; said to have fled to Kyushu.
+Asakura vassal. Sadakage's second son. Governor of Ono District. Fell out with his brother Takakage, fled to the Wakasa Takeda. Allied with the Hongan-ji against Takakage in vain.
 @7648
-Asakura vassal. Kagetaka's son. Commander of the pursuit of Nobunaga. After Yoshikage lost at Tonezaka, went over to Nobunaga and drove Yoshikage to suicide. Later killed by the Ikko uprising.
+Asakura vassal. Kagetaka's son. Commander of the pursuit of Nobunaga. Went over to Nobunaga after Tonezaka and drove Yoshikage to suicide. Later killed by the Ikko uprising.
 @7650
 Asakura vassal. Son of the first head, Toshikage. As military magistrate, sent troops abroad to make Asakura might known. Fell ill suppressing the Kaga Ikko uprising and died after returning home.
 @7652
@@ -655,39 +655,39 @@ Asakura vassal. Son of the 3rd head, Sadakage. Adopted by Asakura Norikage. Lord
 @7654
 Asakura vassal. Grandson of Toshikage's brother Tsunekage. After Norikage fell ill and went home, commanded the campaign against the Ikko uprising in Kaga. Lost three sons in succession and soon died.
 @7656
-Asakura vassal. Kagetaka's son. Fought hard as commander-in-chief at Anegawa. Served Nobunaga after the Asakura fell, but yielded to the Ikko uprising, angering Nobunaga, and was forced to kill himself.
+Asakura vassal. Kagetaka's son. Commander-in-chief at Anegawa. Served Nobunaga after the Asakura fell, but yielded to the Ikko uprising and was forced to kill himself.
 @7658
-Asakura vassal. One of the four Ichijodani magistrates. Submitted to Nobunaga's Echizen invasion and became Echizen deputy constable with his lands kept, but was attacked and killed by Tomita Nagashige.
+Asakura vassal. One of the four Ichijodani magistrates. Submitted to Nobunaga's Echizen invasion and became Echizen deputy constable, but was attacked and killed by Tomita Nagashige.
 @7660
 Asakura vassal. One of the four Ichijodani magistrates. Marched to Omi to relieve the Asai. Said to have fought at Tonezaka and fallen against Nobunaga's army.
 @7662
 Asakura vassal. After the Asakura fell served the Oda and shone against the Nagashima Ikko uprising. Resentful of his treatment, he rebelled and was shot dead by his own side.
 @7664
-Asakura vassal. Won merit in many places, but was sent off to Noto on suspicion of treason. Joined the Oda and regained his lands, but was killed for complaining of his reward for fighting the Ikko uprising.
+Asakura vassal. Won merit in many places, but was sent off to Noto on suspicion of treason. Joined the Oda and regained his lands, but was killed for complaining of his reward.
 @7666
 Asakura vassal. First to submit to Nobunaga's Echizen invasion and acted as guide. Made Echizen deputy constable for it, but was attacked and killed by the aggrieved Tomita Nagashige.
 @7668
 Asakura vassal. Renowned with his brother Naozumi as the house's bravest. At Anegawa, while his side fled, fought the Tokugawa and fell with his son Takamoto.
 @7670
-Asakura vassal. After the Asakura fell served Akechi Mitsuhide and fought at Honnoji. After Mitsuhide's death joined Shibata Katsuie at Shizugatake. After Katsuie's death, via the Maeda, served the Tokugawa.
+Asakura vassal. After the Asakura fell served Akechi Mitsuhide and fought at Honnoji. After Mitsuhide's death joined Shibata Katsuie at Shizugatake. Later served the Tokugawa.
 @7672
 Maeda vassal. A master of Chujo-style swordsmanship, the "Master Echigo". Took first spear at the Battle of Suemori Castle in Noto. Shone at Odawara, Sekigahara and both Osaka sieges.
 @7674
-Constable of Wakasa. Built Obamayama Castle as his seat. Went to Kyoto at Kanrei Hosokawa Takakuni's call, but lost to the Miyoshi and Yanagimoto and fled to Omi with Shogun Ashikaga Yoshiharu. Skilled in waka.
+Constable of Wakasa. Built Obamayama Castle as his seat. Went to Kyoto at Kanrei Hosokawa Takakuni's call, but lost to the Miyoshi and fled to Omi with Shogun Ashikaga Yoshiharu. Skilled in waka.
 @7676
-Constable of Wakasa. Motomitsu's son. Aided Hosokawa Harumoto against Miyoshi Nagayoshi but lost retainer Awaya Ukyo no suke. Fell out with his son Yoshimune, fled to Omi and returned after a settlement.
+Constable of Wakasa. Motomitsu's son. Aided Hosokawa Harumoto against Miyoshi Nagayoshi but lost a retainer. Fell out with his son Yoshimune, fled to Omi and returned after a settlement.
 @7678
 Constable of Wakasa. Nobutoyo's son. Took the headship after peace with his father. Brother-in-law Ashikaga Yoshiaki turned to him, but constant strife kept him from escorting Yoshiaki to Kyoto.
 @7680
-Constable of Wakasa. Yoshimune's eldest son. Attacked by Asakura Yoshikage, confined in Echizen. Returned to Wakasa after the Asakura fell. Joined Akechi Mitsuhide after Honnoji; killed after his death.
+Constable of Wakasa. Yoshimune's eldest son. Attacked by Asakura Yoshikage, confined in Echizen. Returned to Wakasa after the Asakura fell. Joined Akechi Mitsuhide after Honnoji; killed.
 @7682
-Wakasa Takeda vassal. Lord of Kuniyoshi Castle. Later joined Nobunaga and fought across the land. Begged Nobunaga to pardon his old lord Motoaki when he was confined. After Honnoji joined Hideyoshi.
+Wakasa Takeda vassal. Lord of Kuniyoshi Castle. Later joined Nobunaga and fought across the land. Begged Nobunaga to pardon his old lord Motoaki. After Honnoji joined Hideyoshi.
 @7684
 Wakasa Takeda vassal. Lord of Takahama Castle. The Henmi are a Wakasa Takeda branch. Submitted to Nobunaga's Echizen invasion and fought across the land. Kept his lands and gained 3,000 koku.
 @7686
 Sengoku daimyo of Omi. Lord of Odani Castle. First served the Kyogoku, then grew by exploiting their strife. With Asakura aid beat off Rokkaku Sadayori's army and ruled northern Omi.
 @7688
-Sengoku daimyo of Omi. Lord of Odani Castle. Sukemasa's son. His policy of falling in with the Rokkaku angered his retainers, and he gave the headship to Nagamasa. Killed himself when the Asai fell.
+Sengoku daimyo of Omi. Lord of Odani Castle. Sukemasa's son. His pro-Rokkaku policy angered his retainers, and he gave the headship to Nagamasa. Killed himself when the Asai fell.
 @7690
 Sengoku daimyo of Omi. Lord of Odani Castle. Hisamasa's son. Married Nobunaga's sister Oichi, but valued the Asakura and opposed Nobunaga. Sent Oichi and daughters to him, killed himself.
 @7692
@@ -707,9 +707,9 @@ Toyotomi vassal, one of the Seven Spears of Shizugatake. As Hideyori's guardian 
 @7706
 Served seven lords including Tokugawa Ieyasu, gaining fief with each change; held Ise Anotsu, 320,000 koku. Led the van in battle and oversaw the building of many castles.
 @7708
-Asai vassal, once a Mt. Hiei monk. Joined Oda Nobunaga after the Asai fell. Led the van of Hideyoshi's Chugoku campaign and became lord of Tottori Castle in Inaba. Hideyoshi's storyteller in later life.
+Asai vassal, once a Mt. Hiei monk. Joined Nobunaga after the Asai fell. Led the van of Hideyoshi's Chugoku campaign and became lord of Tottori Castle in Inaba. Hideyoshi's storyteller later.
 @7710
-Toyotomi vassal, lord of Tottori Castle in Inaba. Son of Keijun. Served in Korea. At Sekigahara first joined the East, then defected to the West and joined the Fushimi assault; dispossessed after the war.
+Toyotomi vassal, lord of Tottori Castle in Inaba. Son of Keijun. Served in Korea. At Sekigahara first joined the East, then defected to the West; dispossessed after the war.
 @7712
 Toyotomi vassal, first under Miyabe Keijun. Elder of Hidetsugu, held Mikawa Okazaki, 50,000 koku. Joined the East at Sekigahara, captured Mitsunari, got Chikugo Yanagawa, 320,000 koku.
 @7714
@@ -729,29 +729,29 @@ Niwa vassal, later served the Toyotomi as one of the Five Magistrates. Skilled i
 @7728
 Toyotomi vassal, one of the Seven Spears of Shizugatake. In the Chugoku campaign slew Akai Naomasa, the "Red Demon of Tanba". Defected to the East at Sekigahara and kept his fief.
 @7730
-Sengoku daimyo of Omi. Backed the exiled Shogun Ashikaga Yoshiharu and was treated as equal to a Kanrei. Famed as the first to carry out "castle razing", a forerunner of the one-castle-per-province decree.
+Sengoku daimyo of Omi. Backed the exiled Shogun Ashikaga Yoshiharu and was treated as equal to a Kanrei. Famed as the first to carry out "castle razing".
 @7732
 Sengoku daimyo of Omi, son of Sadayori. Expanded in southern Omi, sheltered the Ashikaga shoguns driven from Kyoto by the Miyoshi and mediated for them. Lost his lands to Nobunaga's march on Kyoto.
 @7734
 Sengoku daimyo of Omi, son of Yoshikata. Lost his vassals' trust by murdering chief elder Goto Katatoyo. Defeated by Nobunaga's march on Kyoto and wandered; archery tutor to Hideyori in old age.
 @7736
-Rokkaku vassal. Led the Rokkaku van in many campaigns and won fame. In the Kannonji Disturbance, when Yoshiharu murdered Goto Katatoyo, he mediated between Yoshiharu and the vassals.
+Rokkaku vassal. Led the Rokkaku van in many campaigns and won fame. In the Kannonji Disturbance, mediated between Yoshiharu and the vassals.
 @7738
 Rokkaku vassal, Sadahide's son. Joined the Oda as Nobunaga's third son Nobutaka was adopted by his brother-in-law Kanbe Tomomori. Sheltered Nobunaga's family at Honnoji.
 @7740
 Oda vassal, son of Katahide. Married Nobunaga's daughter. Served Hideyoshi after Honnoji and held Mutsu Aizu, 920,000 koku. Hideyoshi reportedly feared his talent in both arts and arms.
 @7742
-Toyotomi vassal, Ujisato's heir. Inherited Mutsu Aizu, 920,000 koku, but was cut to Shimotsuke Utsunomiya, 180,000, after a clan feud. Joined the East at Sekigahara and regained Aizu, 600,000 koku.
+Toyotomi vassal, Ujisato's heir. Inherited Mutsu Aizu, 920,000 koku, but was cut to Shimotsuke Utsunomiya, 180,000, after a clan feud. Joined the East at Sekigahara and regained Aizu.
 @7744
 Rokkaku vassal, called one of the "Two Fuji of the Rokkaku" with the Shindo. Guarded Yoshikata and his son on their trip to Kyoto. Killed by his lord Yoshiharu in the Kannonji Disturbance.
 @7746
 Rokkaku vassal, Katatoyo's second son. Succeeded as head after his father died in the Kannonji Disturbance. A chief retainer of Yoshiharu, but surrendered to Nobunaga's march on Kyoto.
 @7748
-Rokkaku vassal, lord of Kihama Castle. Called a "Fuji" alongside Goto Katatoyo. Active mainly in diplomacy: dealt with the shogunate, the Hosokawa and Honganji, and mediated between Enryakuji and the Hokke sect.
+Rokkaku vassal, lord of Kihama Castle. Called a "Fuji" alongside Goto Katatoyo. Active in diplomacy with the shogunate, the Hosokawa and Honganji, and mediated between Enryakuji and the Hokke sect.
 @7750
 Rokkaku vassal. Succeeded after his brother Katamochi died. Signed the Rokkaku Code with his father Sadamochi. After the Rokkaku fell, lived as a ronin, then served Oda Nobukatsu and Gamo Ujisato.
 @7752
-Rokkaku vassal, son of Shigekata, founder of Yoshida-style archery. Refused Yoshikata's demand to be taught archery and deserted, serving the Asakura for a time. Returned years later and taught him.
+Rokkaku vassal, son of Shigekata, founder of Yoshida-style archery. Refused Yoshikata's demand to be taught archery and deserted, serving the Asakura. Returned years later and taught him.
 @7754
 Omi gentry under Akechi Mitsuhide. After Mitsuhide's death served Shibata Katsutoyo, then Hideyoshi; held Iyo Fuchu, 70,000 koku. Defected to the East at Sekigahara but was dispossessed after the war.
 @7756
@@ -773,7 +773,7 @@ Iga gentry, one of the Iga jonin houses with Hattori and Fujibayashi. Used ninju
 @7772
 Iga gentry holding Inoda district, a leader of the gentry league. Fought hard defending Ichinomiya Castle against Nobunaga's Iga invasion, but it fell to superior numbers and he died.
 @7774
-12th Muromachi Shogun. Defeated by Miyoshi Motonaga, who rose in Awa, and fled to Omi. After Motonaga's death returned to Kyoto under Hosokawa Harumoto, then fell out with him and resigned.
+12th Muromachi Shogun. Defeated by Miyoshi Motonaga and fled to Omi. After Motonaga's death returned to Kyoto under Hosokawa Harumoto, then fell out with him and resigned.
 @7776
 13th Muromachi Shogun. Learned Shinkage-style secrets from Kamiizumi Nobutsuna. Strove to restore shogunal power; ambushed by Matsunaga Hisahide and others, fought alone and killed himself.
 @7778
@@ -789,23 +789,23 @@ Ashikaga vassal, later served the Chosokabe. After the Chosokabe were dispossess
 @7788
 Ashikaga vassal. After Yoshiteru's murder helped raise his brother Yoshiaki. Later kept the Hosokawa line alive by sound judgement. Also famed as a cultured man who received the Kokin Denju.
 @7790
-Oda vassal, Fujitaka's son. Married Akechi Mitsuhide's daughter but joined the Toyotomi after Honnoji. Joined the East at Sekigahara, held Buzen Nakatsu, 396,000 koku. One of Rikyu's Seven Disciples.
+Oda vassal, Fujitaka's son. Married Akechi Mitsuhide's daughter but joined the Toyotomi after Honnoji. Joined the East at Sekigahara, held Buzen Nakatsu. One of Rikyu's Seven Disciples.
 @7792
 Ashikaga vassal skilled in tea. After Yoshiteru's murder served Hosokawa Fujitaka, active in the Tango conquest. Joined the East at Sekigahara; held Bungo Kitsuki, 26,000 koku.
 @7794
 Ashikaga vassal. After Yoshiteru's murder served his brother Yoshiaki, quietly aiding his rise to shogun. Protected Christianity and introduced the missionary Luis Frois to Oda Nobunaga.
 @7796
-Tokugawa vassal. Drafted laws such as the Buke Shohatto. Also active in intrigue, provoking the Hokoji bell inscription incident as a pretext for the Osaka campaign; nicknamed the "Black-robed Minister".
+Tokugawa vassal. Drafted laws such as the Buke Shohatto. Also active in intrigue, provoking the Hokoji bell inscription incident as a pretext for the Osaka campaign; the "Black-robed Minister".
 @7798
 Toyotomi vassal. Failed to hold Bakurogabuchi Fort in the Winter Siege and was mocked as the "bitter orange warrior". Died fighting in the Summer Siege. Said to be the baboon-slayer Iwami Jutaro.
 @7800
-Tokugawa vassal, a Tendai monk who mastered doctrine on Mt. Hiei. Became Ieyasu's aide and wielded great power in state affairs, called the "Black-robed Minister". One theory says he was Akechi Mitsuhide.
+Tokugawa vassal, a Tendai monk who mastered doctrine on Mt. Hiei. Became Ieyasu's aide and wielded great power in state affairs, the "Black-robed Minister". Rumoured to be Mitsuhide.
 @7802
-Tokugawa vassal, founder of the Hayashi school of Zhu Xi Confucianism. With Ishin Suden slandered Hideyori over the Hokoji bell inscription, triggering the Osaka campaign. Later drafted shogunate documents.
+Tokugawa vassal, founder of the Hayashi school of Zhu Xi Confucianism. With Ishin Suden slandered Hideyori over the Hokoji bell inscription, triggering the Osaka campaign. Drafted shogunate documents.
 @7804
-Kanrei Hosokawa vassal. Took the name Tanemichi from Shogun Ashikaga Yoshitane. Backed his lord Takakuni and built a great power across Tanba. Later joined Hosokawa Harumoto and fought Takakuni.
+Kanrei Hosokawa vassal. Took the name Tanemichi from Shogun Ashikaga Yoshitane. Backed his lord Takakuni and built a great power across Tanba. Later joined Hosokawa Harumoto against Takakuni.
 @7806
-Kanrei Hosokawa vassal, Tanemichi's son. Repeatedly attacked by the Miyoshi. Resisted but later surrendered to Matsunaga Hisahide and lost his castle; Hisahide's nephew Hikoroku took Yakami Castle.
+Kanrei Hosokawa vassal, Tanemichi's son. Repeatedly attacked by the Miyoshi. Resisted but later surrendered to Matsunaga Hisahide and lost his castle.
 @7808
 Tanba gentry, lord of Yakami Castle, Harumichi's son. Retook his castle from the Miyoshi and grew in power. Besieged by Akechi Mitsuhide, he surrendered and was crucified at Azuchi.
 @7810
@@ -821,11 +821,11 @@ Hatano vassal, lord of Momii Castle. Famed for valour, called the "Blue Demon" b
 @7820
 Tanba gentry, lord of Saikusho Castle, famed for bravery. After the Hatano fell he refused Akechi Mitsuhide's offer of service and sent his son Ujikiyo instead, who died at Yamazaki.
 @7822
-Sengoku daimyo of Tango who often fought the Takeda of neighbouring Wakasa. The Isshiki, a branch of the Seiwa Genji Ashikaga, ranked as one of the Four Offices with Yamana, Akamatsu and Kyogoku.
+Sengoku daimyo of Tango who often fought the neighbouring Wakasa Takeda. The Isshiki, a branch of the Ashikaga, ranked as one of the Four Offices with Yamana, Akamatsu and Kyogoku.
 @7824
-Sengoku daimyo of Tango, Yoshiyuki's son. Attacked by the Oda for sheltering Ashikaga Yoshiaki after his flight from Kyoto. Fought well but lost through the betrayal of Numata Kageyu and killed himself.
+Sengoku daimyo of Tango, Yoshiyuki's son. Attacked by the Oda for sheltering Ashikaga Yoshiaki. Fought well but lost to Numata Kageyu's betrayal and killed himself.
 @7826
-Sengoku daimyo of Tango, Yoshimichi's son. After his father's death fought Hosokawa Fujitaka with Inatomi Sukenao. Made peace through Mitsuhide and married Fujitaka's daughter, but rebelled again and was killed.
+Sengoku daimyo of Tango, Yoshimichi's son. After his father's death fought Hosokawa Fujitaka with Inatomi Sukenao. Made peace and married Fujitaka's daughter, but rebelled and was killed.
 @7828
 Sengoku daimyo of Tango. After nephew Yoshisada was murdered by Hosokawa Fujitaka, took Yumiki Castle and the Isshiki. Besieged by Tadaoki, he charged the enemy camp and died.
 @7830
@@ -843,7 +843,7 @@ Thirteenth son of the 8th Honganji head Rennyo. After Otsu Kensho-ji became abbo
 @7842
 Rennyo's grandson, abbot of Ganshoji at Ise Nagashima. Led Ikko followers against Nobunaga's punitive force, but lost to his scorched-earth tactics and drowned himself in the Kiso River.
 @7844
-Monk of the Shinshu Honganji branch serving the 9th head Jitsunyo. Briefly stopped attending court when his nephews Yorihide and Yorimori acted suspiciously, then returned. Gentle, he was respected by all.
+Monk of the Shinshu Honganji branch serving the 9th head Jitsunyo. Briefly stopped attending court when his nephews Yorihide and Yorimori acted suspiciously, then returned. Gentle, respected by all.
 @7846
 Warrior monk of Ishiyama Honganji. Became one when Kennyo took office as the 11th head. Loved tea; the "Tennojiya Kaiki" records tea gatherings he held for Tsuda Sotatsu and others.
 @7848
@@ -865,19 +865,19 @@ Sengoku daimyo of Settsu. Allied with Miyoshi Motonaga to beat Hosokawa Takakuni
 @7864
 Oda vassal, Harumoto's heir. Joined Nobunaga, who marched on Kyoto with Ashikaga Yoshiaki. Took the name Akimoto from Yoshiaki and married Nobunaga's sister Inu. Played kemari with Nobunaga.
 @7866
-Last Kanrei of the Muromachi shogunate. Backed by Miyoshi Nagayoshi against Hosokawa Harumoto. Entered Kyoto when Harumoto fled to Omi and became Kanrei. Moved to Yodo Castle in Settsu, where he died.
+Last Kanrei of the Muromachi shogunate. Backed by Miyoshi Nagayoshi against Hosokawa Harumoto. Became Kanrei when Harumoto fled to Omi. Moved to Yodo Castle in Settsu, where he died.
 @7868
 Head of the Tenkyu Hosokawa. Joined Ashikaga Yoshiaki, whom Nobunaga escorted to Kyoto. Urged Yoshiaki not to rise against Nobunaga, but later fought beside him and lost. Then served Nobunaga.
 @7870
-Constable of Awa. At Akamatsu Harumasa's request fought Amago Haruhisa in Bitchu and lost. Later tried to enter Kyoto with Ashikaga Yoshihide, but fell out with his vassal Miyoshi Yoshikata and was killed by him.
+Constable of Awa. At Akamatsu Harumasa's request fought Amago Haruhisa in Bitchu and lost. Later tried to enter Kyoto with Ashikaga Yoshihide, but fell out with Miyoshi Yoshikata and was killed.
 @7872
-Mochitaka's son. Raised by Miyoshi Yoshikata, who killed his father, and became lord of Katsuzui Castle in Awa. Helped Chosokabe Motochika kill Nagaharu, but Nagaharu's brother drove him out and he killed himself.
+Mochitaka's son. Raised by Miyoshi Yoshikata, who killed his father, and became lord of Katsuzui Castle in Awa. Helped Chosokabe Motochika kill Nagaharu, but was driven out and killed himself.
 @7874
 Hosokawa vassal. Seized his house's real power, drove out his lord Harumoto and took control of the Kinai. After the deaths of his heir Yoshioki and his brothers he fell mentally and physically ill and died.
 @7876
 Nagayoshi's heir, a shogunal attendant. Won battles against the Rokkaku and Hatakeyama and was a bright hope, but died suddenly at 22. Said to have been poisoned by Matsunaga Hisahide.
 @7878
-Motonaga's second son. After his brother Nagayoshi entered the Kinai, handled the conquest of their home Awa. Right hand to Nagayoshi in governance and war; died at the Battle of Kumeda in Izumi. Skilled in tea.
+Motonaga's second son. After his brother Nagayoshi entered the Kinai, handled the conquest of their home Awa. Right hand to Nagayoshi in governance and war; died at Kumeda in Izumi. Skilled in tea.
 @7880
 Yoshikata's son. Succeeded under Shinohara Nagafusa's guidance, but swayed by slander killed Nagafusa with Hosokawa Sanemoto. Died fighting Sanemoto, who had joined Chosokabe Motochika.
 @7882
@@ -889,7 +889,7 @@ Fuyuyasu's son. Succeeded his father and led the Awaji navy. First allied with I
 @7888
 Sanuki gentry of the Daiei-Kyoroku years. When his son Kinmitsu died young he adopted Miyoshi Motonaga's fourth son Kazumasa. The Sogo were said to be a branch of the Ueda of Yamada District.
 @7890
-Fourth son of Miyoshi Motonaga. Succeeded the Sogo and became lord of Sogo Castle in Sanuki. Famed as the clan's fiercest warrior, the "Demon Sogo". Died falling from his horse on the way to Arima Gongen.
+Fourth son of Miyoshi Motonaga. Succeeded the Sogo and became lord of Sogo Castle in Sanuki. Famed as the clan's fiercest warrior, the "Demon Sogo". Died falling from his horse.
 @7892
 Sogo Kazumasa's son. After Nagayoshi's death headed the main line under the Miyoshi Triumvirate. Submitted to Nobunaga but sheltered Ashikaga Yoshiaki, so the Oda attacked and he died.
 @7894
@@ -901,13 +901,13 @@ Miyoshi vassal, chief of the Miyoshi Triumvirate. Repeatedly allied and broke wi
 @7900
 Hosokawa vassal, lord of Enami Castle in Settsu. Aide to Harumoto, fought in many battles. Later clashed repeatedly with his kinsman Miyoshi Nagayoshi and was killed at Eguchi in Settsu.
 @7902
-Hosokawa vassal, lord of Enami Castle in Settsu, Masanaga's son. Fought his father's killer Nagayoshi, then made peace with the Triumvirate. Yielded to Nobunaga; later served Toyotomi and Tokugawa.
+Hosokawa vassal, lord of Enami Castle in Settsu, Masanaga's son. Fought his father's killer Nagayoshi, then made peace with the Triumvirate. Yielded to Nobunaga; later served Toyotomi.
 @7904
 Settsu gentry favoured by Hosokawa Harumoto and the shoguns. When Nagayoshi backed Ujitsuna against Harumoto, he sided with Ujitsuna, lost, and was made to kill himself by Harumoto.
 @7906
 Settsu gentry, lord of Ikeda Castle, Nobumasa's son. Succeeded after Harumoto forced his father to suicide. Served Miyoshi Nagayoshi and won merit against the Hatano and the Kawachi Hatakeyama.
 @7908
-Settsu gentry, lord of Ikeda Castle, Nagamasa's son. Yielded to Nobunaga's Kinai force and was called one of the "Three Constables of Settsu" with Itami and Wada, but was expelled by kin allied with the Miyoshi.
+Settsu gentry, lord of Ikeda Castle, Nagamasa's son. Yielded to Nobunaga's Kinai force and was called one of the "Three Constables of Settsu", but was expelled by kin allied with the Miyoshi.
 @7910
 Settsu gentry, lord of Ikeda Castle, Nagamasa's son. Succeeded when his brother Katsumasa fled. Allied with the Miyoshi Triumvirate against Nobunaga, then surrendered and served Araki Murashige.
 @7912
@@ -917,7 +917,7 @@ Ikeda vassal, lord of Ibaraki Castle in Settsu. Killed Wada Koremasa. Followed A
 @7916
 Hosokawa vassal. Killed Kanrei Hosokawa Takakuni, destroyed Miyoshi Motonaga and put down the Hokke uprising in Kyoto. After Masanaga fell at Eguchi he declined and vanished.
 @7918
-Miyoshi vassal, one of the Miyoshi Triumvirate, treated like Miyoshi kin. Answered Shogun Yoshiaki's rising and held Yodo Castle in Yamashiro, but was attacked by Hosokawa Fujitaka and others and killed.
+Miyoshi vassal, one of the Miyoshi Triumvirate. Answered Shogun Yoshiaki's rising and held Yodo Castle in Yamashiro, but was attacked by Hosokawa Fujitaka and others and killed.
 @7920
 Hosokawa vassal, lord of Amagiri Castle in Sanuki. Followed the Miyoshi after his house fell. Dealt with Nobunaga, then yielded to Chosokabe Motochika, adopting Motochika's second son Chikakazu as heir.
 @7922
@@ -929,27 +929,27 @@ Sanuki gentry, lord of Katsuga Castle. Held it against Chosokabe Motochika's San
 @7928
 Miyoshi vassal. Drew up the "Shinka Seishiki" domain code, the base of Miyoshi rule. Ranked just below the Triumvirate, but was slandered by his kinsman Shinohara Jiton and killed by lord Nagaharu.
 @7930
-Miyoshi vassal, a rare villain who usurped his lord's house, killed Shogun Yoshiteru and burned the Great Buddha Hall of Todaiji. Served Nobunaga but rebelled, lost, and blew himself up with the "Hiragumo".
+Miyoshi vassal, a rare villain who usurped his lord's house, killed Shogun Yoshiteru and burned the Great Buddha Hall of Todaiji. Served Nobunaga but rebelled, lost, and blew himself up.
 @7932
 Miyoshi vassal, lord of Tamonyama Castle in Yamato, Hisahide's son. Joined his father in plots such as the murder of Shogun Yoshiteru. Served Nobunaga, rebelled with his father, lost and killed himself.
 @7934
-Miyoshi vassal, Hisahide's brother. Served Nagayoshi with military talent, later steward of the Seven Villages of Yamashina. Attacked by Akai Naomasa of Kuroi Castle in Tanba, he was defeated and killed.
+Miyoshi vassal, Hisahide's brother. Served Nagayoshi with military talent, later steward of the Seven Villages of Yamashina. Attacked by Akai Naomasa in Tanba, he was defeated and killed.
 @7936
 Hosokawa vassal. After his house fell served the Miyoshi and the Ashikaga shoguns, then Akechi Mitsuhide, fighting at Yamazaki. After Mitsuhide's death served Hideyoshi, fighting at Shizugatake.
 @7938
 Constable of Kawachi, lord of Takaya Castle. Fled to Kii when his brother Nagatsune was raised by Kizawa Nagamasa and Yusa Nagayoshi. After Nagatsune's death returned and was reappointed Constable.
 @7940
-Constable of Kawachi, lord of Takaya Castle. Succeeded after his brother Tanenaga died. Sided with Ujitsuna in the Hosokawa feud and fought Miyoshi Yoshikata at Shariji. Died at Iwamuro Castle in Kii.
+Constable of Kawachi, lord of Takaya Castle. Succeeded after his brother Tanenaga died. Sided with Ujitsuna in the Hosokawa feud and fought Miyoshi Yoshikata. Died at Iwamuro Castle in Kii.
 @7942
 Constable of Kawachi, Masakuni's son. Alternately fought and made peace with the Miyoshi. Yielded to Nobunaga and got half of Kawachi, but lost a feud with vassal Yusa Nobunori and fled to Kii.
 @7944
-Head of the Kawachi Hatakeyama, lord of Takaya Castle, Masakuni's son. Succeeded after his brother Takamasa was expelled by Yusa Nobunori and others. Plotted to assassinate Nobunori and was killed instead.
+Head of the Kawachi Hatakeyama, lord of Takaya Castle, Masakuni's son. Succeeded after his brother Takamasa was expelled by Yusa Nobunori. Plotted to assassinate Nobunori and was killed instead.
 @7946
-Hatakeyama vassal, lord of Katano Castle in Kawachi, Deputy Constable. Expelled his lord Takamasa to Kii and raised Takamasa's brother Akitaka. Yielded to Nobunaga's Kinai force and fought Honganji.
+Hatakeyama vassal, lord of Katano Castle in Kawachi, Deputy Constable. Expelled his lord Takamasa to Kii and raised Takamasa's brother Akitaka. Yielded to Nobunaga and fought Honganji.
 @7948
-Hatakeyama vassal, Deputy Constable of Kawachi. A skilled strategist who held real power. Fought Miyoshi Nagayoshi, then made peace by marrying his daughter to him. Assassinated by an anti-Nagayoshi agent.
+Hatakeyama vassal, Deputy Constable of Kawachi. A skilled strategist who held real power. Fought Miyoshi Nagayoshi, then wed his daughter to him in peace. Assassinated by an anti-Nagayoshi agent.
 @7950
-Hatakeyama vassal, Nagayoshi's son, Deputy Constable of Kawachi. Expelled his lord Takamasa to Kii and raised Takamasa's brother Akitaka, then assassinated Akitaka as well. Later killed by Nobunaga.
+Hatakeyama vassal, Nagayoshi's son, Deputy Constable of Kawachi. Expelled his lord Takamasa to Kii and raised Akitaka, then assassinated Akitaka as well. Later killed by Nobunaga.
 @7952
 Toyotomi vassal, son of the Sakai merchant Konishi Ryusa. Led the van in the Korean campaign. Joined the West at Sekigahara, lost and was beheaded. Famed as a devout Christian.
 @7954
@@ -967,11 +967,11 @@ Tsutsui vassal, later a ronin hired by Ishida Mitsunari at high pay. A great gen
 @7966
 Tsutsui vassal, one of the Three Elders of the Tsutsui with Shima Kiyooki and Mori Yoshiyuki. When lord Sadatsugu was moved to Iga Ueno he built Nabari Castle in Iga, 8,300 koku.
 @7968
-Tsutsui vassal, Shigenobu's son. Served the Tokugawa after the Tsutsui fell. Lord of Shimabara in Hizen after Osaka; his heavy taxes and persecution of Christians caused the Shimabara Rebellion.
+Tsutsui vassal, Shigenobu's son. Served the Tokugawa after the Tsutsui fell. Lord of Shimabara after Osaka; his heavy taxes and persecution of Christians caused the Shimabara Rebellion.
 @7970
 Tsutsui vassal, one of the Three Elders with Shima Kiyooki and Matsukura Shigenobu. Held high rank but fell out with lord Sadatsugu, retired and returned to farming in Yamato.
 @7972
-Tsutsui vassal, lord of Ido Castle. Gave the castle to his son Kakuko and served Nobunaga, winning merit and Yamashiro Makishima, 20,000 koku. Dispossessed for joining Akechi Mitsuhide at Yamazaki.
+Tsutsui vassal, lord of Ido Castle. Gave the castle to his son Kakuko and served Nobunaga, winning merit and Yamashiro Makishima. Dispossessed for joining Akechi Mitsuhide at Yamazaki.
 @7974
 Tsutsui vassal, 40,000 koku, married Junkei's sister. Did not follow the Tsutsui to Iga but served Toyotomi Hidenaga. Lost his lands after Sekigahara and later entered Osaka Castle.
 @7976

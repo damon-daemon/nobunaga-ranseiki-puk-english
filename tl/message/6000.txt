@@ -7,7 +7,7 @@
 @6136
 Eldest son of Yoshihiro. Attended Ieyasu with his father when Ieyasu became Minister of the Interior. Succeeded in 1600 but died before his father, who became guardian to his young son Kinhiro.
 @6138
-Son of Takahiro (2nd son of Mitsuhiro), or by some accounts Mitsuhiro's 3rd son. Lord of Kaminokuni. Revolted in 1548 against his cousin Suehiro, lost, and was killed by Suehiro's retainer Nagato Hiromasu.
+Son of Takahiro (2nd son of Mitsuhiro). Lord of Kaminokuni. Revolted in 1548 against his cousin Suehiro, lost, and was killed by Suehiro's retainer Nagato Hiromasu.
 @6140
 Ezo chieftain. Said to descend from Kobayashi Yoshikage, lord of Shinori, who died when attacked by the great Ainu chief Koshamain. Sent as an envoy to the Takeda of Wakasa in 1543.
 @6129
@@ -507,35 +507,35 @@ In this battle,\nboth sides fought well\nand it ended in a draw...
 @6128
 This is as far as you can play\nin this version.\nThank you very much\nfor trying it...
 @6142
-Ezo gentry. Said to descend from Kondo Suetsune, lord of Nehota Hall and a retainer of the Ando. Served as hair-binder at the coming of age of Matsumae Yoshihiro's second son Tadahiro. Served at Osaka.
+Ezo gentry. Said to descend from Kondo Suetsune, lord of Nehota Hall and an Ando retainer. Served as hair-binder at the coming of age of Matsumae Yoshihiro's second son Tadahiro. Served at Osaka.
 @6144
 Ezo gentry. Lord of Moibetsu Hall. The Shimokuni were made Matsumae Constables by the Ando. Attacked by the Ainu, fled to Matsumae in 1562 and later served the Kakizaki.
 @6146
-Ezo gentry. Lord of Wakimoto Hall, later of Kaminokuni Hall. Wed a daughter of Kakizaki Suehiro, but his wife was later executed for her part in poisoning Suehiro's sons Kakizaki Kiyohiro and Motohiro.
+Ezo gentry. Lord of Wakimoto Hall, later Kaminokuni Hall. Wed a daughter of Kakizaki Suehiro, but she was later executed for her part in poisoning Suehiro's sons Kiyohiro and Motohiro.
 @6148
-23rd head of the Nanbu. Eldest son of Masayasu. Built a vassal corps around kin: his 2nd-son brother Ishikawa Takanobu in Tsugaru Ishikawa Castle, 4th-son brother Ishikame Nobufusa in Kokata Castle.
+23rd head of the Nanbu. Eldest son of Masayasu. Built a vassal corps around kin: his brother Ishikawa Takanobu in Tsugaru Ishikawa Castle, another brother Ishikame Nobufusa in Kokata Castle.
 @6150
-24th head of the Nanbu. Son of Yasunobu. Took a name character from Shogun Ashikaga Yoshiharu, becoming Harumasa. From Sannohe Castle built a domain so vast it was "Nanbu land till the moon is full."
+24th head of the Nanbu. Son of Yasunobu. Took a name character from Shogun Ashikaga Yoshiharu, becoming Harumasa. From Sannohe Castle built a vast domain, "Nanbu land till the moon is full."
 @6152
-2nd son of Nanbu head Masayasu (22nd). Governed the Tsugaru district for his nephew Harumasa and did much to expand the Nanbu. Later ambushed by his vassal Oura (Tsugaru) Tamenobu and killed himself.
+2nd son of Nanbu head Masayasu. Governed the Tsugaru district for his nephew Harumasa and expanded the Nanbu greatly. Later ambushed by his vassal Oura (Tsugaru) Tamenobu and killed himself.
 @6154
 26th head of the Nanbu. Son of Takanobu. Won the succession dispute after Harutsugu's (Harumasa's son) death. Troubled by the Kunohe revolt, he allied with Hideyoshi and united his domain.
 @6156
 27th head of the Nanbu. Son of Nobunao. Inherited the headship on his father's death. At Sekigahara joined the Eastern Army and relieved the Mogami. Quelled uprisings, founding the Nanbu domain.
 @6158
-4th son of Nanbu head Masayasu (22nd). Said to have had a small fief from his brother Yasunobu. Lived in Ishikame village and took its name. Lord of Kokata Castle, guarding against the Shiba to the south.
+4th son of Nanbu head Masayasu. Lived in Ishikame village and took its name. Lord of Kokata Castle, guarding against the Shiba to the south.
 @6160
 Nanbu vassal. Son of Masaaki. Adopted by uncle Izumiyama Yasutomo, held Izumiyama village in Sannohe and took the name. His daughter Jishoin later became wife of Lord Nanbu Nobunao.
 @6162
-Nanbu vassal. Eldest son of Furuyasu. His sister was Jishoin, Nobunao's second wife. Took the Ishikame name when that house died out. Ranked among the 20 senior Nanbu retainers as Nobunao's brother-in-law.
+Nanbu vassal. Eldest son of Furuyasu. His sister was Jishoin, Nobunao's second wife. Took the Ishikame name when that house died out. Ranked among the 20 senior Nanbu retainers.
 @6164
 Nanbu vassal. Lord of Kenyoshi Castle. Backed Nobunao in the dispute after Harumasa's death and served as chief elder. Said to have kept a small Kannon statue in his topknot in battle.
 @6166
-Nanbu vassal. Lord of Hachinohe Nezu Castle. Senior retainer who upheld the house with Kita Nobuchika. Kept the castle when Nobunao joined Hideyoshi's Odawara campaign. Said to be blind from eye disease.
+Nanbu vassal. Lord of Hachinohe Nezu Castle. Senior retainer who upheld the house with Kita Nobuchika. Kept the castle when Nobunao joined the Odawara campaign. Said to be blind.
 @6168
 Eldest son of Nobuzane. Ukyo. Served the Nanbu as lord of Kunohe Castle. The Kunohe, a Nanbu branch, trace to Nanbu Yukitsura (6th son of Mitsuyuki). Married a daughter of Hachinohe Nobunaga.
 @6170
-Nanbu vassal. Son of Nobunaka. After Harumasa's death he backed his brother Sanechika as heir, lost, and rebelled. Fought well against Toyotomi forces sent at Nobunao's request, but lost and was beheaded.
+Nanbu vassal. Son of Nobunaka. After Harumasa's death he backed his brother Sanechika as heir, lost, and rebelled. Fought well against Toyotomi forces, but lost and was beheaded.
 @6172
 Nanbu vassal. Son of Nobunaka. Married Harumasa's 2nd daughter, becoming a candidate for heir. Held Kunohe Castle with his rebel brother Masazane. Fought the Toyotomi, lost and was beheaded.
 @6174
@@ -543,7 +543,7 @@ Nanbu vassal. 4th son of Kunohe Nobunaka. First son-in-law of Shiba Akinao, lord
 @6176
 Nanbu vassal. Lord of Oura Castle. Wilful and without his vassals' trust. Died attacking Wakutoku Castle, but his men, unaware, retreated, learning only on returning that their lord was missing.
 @6178
-Nanbu vassal. Eldest son of Masanobu. Lord of Oura Castle. Inherited after his father's death. Said to have been frail from birth. Took Oura (Tsugaru) Tamenobu as husband of his daughter Inu and made him heir.
+Nanbu vassal. Eldest son of Masanobu. Lord of Oura Castle. Said to have been frail from birth. Took Oura (Tsugaru) Tamenobu as husband of his daughter Inu and made him heir.
 @6180
 1st lord of the Hirosaki domain. Wed a daughter of Oura Tamenori. Broke from the Nanbu and took 17 years to unify Tsugaru. Joined Hideyoshi's Odawara campaign and was recognised as lord of Tsugaru.
 @6182
@@ -551,23 +551,23 @@ Nanbu vassal. Eldest son of Masanobu. Lord of Oura Castle. Inherited after his f
 @6184
 Tsugaru vassal. From Numata, Kozuke. Wandered the land training in arms until he saw Tamenobu's worth and entered his service as strategist. Contributed greatly to Tamenobu's unification of Tsugaru.
 @6186
-Tsugaru vassal. One of the three Oura elders who supported Tamenobu's early years. Fought Ishikawa Takanobu, took Wakutoku Castle and became its lord. Suspected of treason by Tamenobu and murdered.
+Tsugaru vassal. One of the three Oura elders backing Tamenobu's early years. Fought Ishikawa Takanobu, took Wakutoku Castle. Suspected of treason by Tamenobu and murdered.
 @6188
-Tsugaru vassal. One of the three Oura elders who supported Tamenobu's early years. The Kanehira were an Oura branch; Tanesato Morizumi (Oura Morinobu's brother) held Kanehira village and took its name.
+Tsugaru vassal. One of the three Oura elders who supported Tamenobu's early years. An Oura branch; Tanesato Morizumi held Kanehira village and took its name.
 @6190
-Tsugaru vassal. One of the three Oura elders who supported Tamenobu's early years. From Shinano, he moved to Tsugaru and served the Oura. Distinguished at the sieges of Daikoji and Ishikawa Castles.
+Tsugaru vassal. One of the three Oura elders who supported Tamenobu's early years. From Shinano, he served the Oura. Distinguished at the sieges of Daikoji and Ishikawa Castles.
 @6192
-Head of the Namioka Kitabatake. Son of Akitomo. Based at Namioka Castle and called the Namioka Palace. Under Tomonaga, the "Tsugaru Gunchu Myoji", an account of Sengoku-era Tsugaru, was compiled.
+Head of the Namioka Kitabatake. Son of Akitomo. Based at Namioka Castle, called the Namioka Palace. Under Tomonaga the "Tsugaru Gunchu Myoji" was compiled.
 @6194
 Head of the Namioka Kitabatake. Son of Tomonaga. The family began when Kitabatake Akikuni (Akiie's great-grandson) came in the late Nanbokucho. Akikuni's son Akiyoshi built Namioka Castle.
 @6196
-Head of the Namioka Kitabatake. Son of Tomonori. Devoted himself to restoring temples and shrines, which strained finances and sparked a clan feud. Killed by his uncle Tomonobu, who held Kawara Palace.
+Head of the Namioka Kitabatake. Son of Tomonori. Devoted himself to restoring temples and shrines, which strained finances and sparked a clan feud. Killed by his uncle Tomonobu.
 @6198
 Head of the Namioka Kitabatake. Son of Tomokazu. Wed a daughter of Ando Chikasue. Namioka Castle fell to Tsugaru Tamenobu, so he turned to the Ando as Kitabatake Danjo. Said to have killed himself.
 @6200
 Ando vassal. Son of Akimura. With his father, who lost Namioka Castle to Tsugaru Tamenobu, relied on the Ando. Renamed Kitabatake Ukon, he served as envoy to Hideyoshi among other duties.
 @6202
-Kin of the Namioka Kitabatake. Son of Tomonori. When his brother Tomokazu was killed by their rebel uncle Namioka Tomonobu, he reportedly killed Tomonobu. The clan's power declined rapidly after this.
+Kin of the Namioka Kitabatake. Son of Tomonori. When his brother Tomokazu was killed by their uncle Namioka Tomonobu, he reportedly killed Tomonobu. The clan declined rapidly after this.
 @6204
 Kin of the Namioka Kitabatake. Son of Tomonaga. Inherited the extinct Kawara Palace. Later fell out with his nephew Tomokazu and rebelled, killing him, but was slain by Tomokazu's brother Akinori.
 @6206
@@ -579,9 +579,9 @@ Head of the Oshu Shiba. Son of Tsunesada. Often fought neighbouring Nanbu, fell 
 @6212
 Head of the Oshu Shiba. Son of Akizane. Gave himself to idle pleasure, losing his vassals. Later attacked by Nanbu Nobunao and ruined. Fled to former retainers and hid for over ten years.
 @6214
-Kin of the Oshu Shiba. 2nd son of Akitaka. Became lord of Shizukuishi Castle when his father took the Shizukuishi region and styled himself Shizukuishi Palace. Castle fell to Nanbu Nobunao at the Shiba's fall.
+Kin of the Oshu Shiba. 2nd son of Akitaka. Became lord of Shizukuishi Castle when his father took the Shizukuishi region. Castle fell to Nanbu Nobunao at the Shiba's fall.
 @6216
-Kin of the Oshu Shiba. 3rd son of Akitaka. Became lord of Inokosu Hall when his father took the Shizukuishi region and styled himself Inokosu Palace. Hall fell to Nanbu Nobunao at the Shiba's fall.
+Kin of the Oshu Shiba. 3rd son of Akitaka. Became lord of Inokosu Hall when his father took the Shizukuishi region. Hall fell to Nanbu Nobunao at the Shiba's fall.
 @6218
 Shiba vassal. Styled Higo. Often remonstrated with his lord Akinao, who neglected government for idle pleasure, but was ignored. Died with his house when Nanbu Nobunao destroyed the Shiba.
 @6220
@@ -597,31 +597,31 @@ Oshu gentry. Son of Hirosato. Lord of Nabekura Castle. At Sekigahara he marched 
 @6230
 Oshu gentry. Lord of Hanamaki Castle. A Waga cadet. Dispossessed for skipping Hideyoshi's Odawara campaign. Later rose with his brother Waga Yoshitada, but lost to the Oshu Shioki army and fled.
 @6232
-Oshu gentry. Lord of Futago Castle. Dispossessed for skipping Hideyoshi's Odawara campaign. Later rose in revolt and retook his castle, but lost to the Oshu Shioki army and was killed by villagers while fleeing.
+Oshu gentry. Lord of Futago Castle. Dispossessed for skipping the Odawara campaign. Later revolted and retook his castle, but lost to the Oshu Shioki army and was killed by villagers while fleeing.
 @6234
-15th head of the Kasai. 2nd son of Harushige. Lord of Teraike Castle. His brother Morinobu and Morinobu's adopted son Harukiyo died young, so he inherited. Took a name character from Ashikaga Yoshiharu.
+15th head of the Kasai. 2nd son of Harushige. Lord of Teraike Castle. His brother Morinobu and Morinobu's adopted son died young, so he inherited. Took a name character from Ashikaga Yoshiharu.
 @6236
 16th head of the Kasai. Eldest son of Harutane. Lord of Teraike Castle. Inherited on his father's death. Sickly, he left little of note and died of illness after only 5 years in power.
 @6238
-17th head of the Kasai. 2nd son of Harutane. Lord of Teraike Castle. Inherited on his brother Chikanobu's death. Allied with the Date against the Osaki. Skipped Hideyoshi's Odawara campaign and was dispossessed.
+17th head of the Kasai. 2nd son of Harutane. Lord of Teraike Castle. Inherited on his brother's death. Allied with the Date against the Osaki. Skipped the Odawara campaign and lost his lands.
 @6240
-Kasai vassal. The Iwabuchi descend from Hidesato-line Fujiwara. In the late Kamakura period Shimokobe Sadatsune, who served Prince Munetaka, settled in Iwabuchi, Sarushima, Shimosa, and took the name.
+Kasai vassal. The Iwabuchi descend from Hidesato-line Fujiwara. In the late Kamakura period Shimokobe Sadatsune, who served Prince Munetaka, settled in Iwabuchi, Shimosa, and took the name.
 @6242
 Kasai vassal. Lord of Kashiwagi Castle. Leader of the Okita Oikawa band. Feuded with Chiba Saburo Nobuchika in 1559, sparking the Kashiwagi Castle Incident. The Oikawa band was crushed by the Ohara.
 @6244
-Kasai vassal. Lord of Obayashi Castle. The Kashiyama were Oshu Chiba kin. Chiefs of Isawa district, famed for military strength. Father of Kashiyama Akimune, commander in the Kasai-Osaki uprising.
+Kasai vassal. Lord of Obayashi Castle. The Kashiyama were Oshu Chiba kin. Chiefs of Isawa district, famed for military strength. Father of Kashiyama Akimune.
 @6246
-Kasai vassal. Eldest son of Akimune. After the house fell he served the Nanbu. Served as keeper of Iwasaki Castle and helped quell the Waga uprising, but was poisoned by his lord Toshinao, who feared his valour.
+Kasai vassal. Eldest son of Akimune. After the house fell he served the Nanbu. Keeper of Iwasaki Castle, he helped quell the Waga uprising, but was poisoned by his lord Toshinao, who feared his valour.
 @6248
-Kasai vassal. 3rd son of Kashiyama Akiyoshi. Lord of Oyama Castle. With brother Orii Akihisa he was among the fiercest warriors in the domain. In the 1581 Kashiyama civil strife he killed the elder Mita Shogen.
+Kasai vassal. 3rd son of Kashiyama Akiyoshi. Lord of Oyama Castle. With brother Orii Akihisa he was among the fiercest warriors in the domain. In 1581 he killed the elder Mita Shogen.
 @6250
-Kasai vassal. 4th son of Kashiyama Akiyoshi. Lord of Orii Hall. One of the fiercest warriors in the domain, he killed the elder Mita Shogen in the Kashiyama civil strife. Led the rebels in the Kasai-Osaki uprising.
+Kasai vassal. 4th son of Kashiyama Akiyoshi. Lord of Orii Hall. One of the fiercest warriors in the domain, he killed the elder Mita Shogen. Led the rebels in the Kasai-Osaki uprising.
 @6252
-Kasai vassal. Lord of Higashidate and Yonegasaki Castles. Standard-bearer of Kesen. In the Hamada Disturbance against the Kumagai band he plotted revolt over the main house's handling, but lost and fell.
+Kasai vassal. Lord of Higashidate and Yonegasaki Castles. Standard-bearer of Kesen. In the Hamada Disturbance he plotted revolt over the main house's handling, but lost and fell.
 @6254
-Kasai vassal. Lord of Yoneya Castle. Eldest son of Tsunetoki. The Yoneya descend from the Kamekakegawa Chiba. Murdered by Date Masamune at Fukaya with his brothers Tsunetada and Nobutada.
+Kasai vassal. Lord of Yoneya Castle. Eldest son of Tsunetoki. The Yoneya descend from the Kamekakegawa Chiba. Murdered by Date Masamune at Fukaya with his brothers.
 @6256
-Kasai vassal. Lord of Takeyari Castle. Fought to quell the Tomizawa rebellion and the Hamada-Kumagai disturbance. Murdered by Date Masamune at Fukaya, Monou, with his brother Yoshinobu.
+Kasai vassal. Lord of Takeyari Castle. Fought to quell the Tomizawa rebellion and the Hamada-Kumagai disturbance. Murdered by Date Masamune at Fukaya with his brother Yoshinobu.
 @6258
 Kasai vassal. Lord of Todate Castle. Distinguished in quelling the Hamada Disturbance and replaced the Hamada as standard-bearer of Kesen, with a gold baton. Later murdered by Date Masamune.
 @6260
@@ -635,17 +635,17 @@ Osaki vassal. Lord of Oshu Ichiguri Castle. Said to be grandfather of Ichiguri H
 @6268
 Osaki vassal. Lord of Ichiguri Castle. In the Kasai-Osaki uprising he held his castle and fought to the end. Afterwards served the Mogami as warden of Tsuruoka Castle, but rebelled and was executed.
 @6270
-Osaki vassal. Lord of Masaka Castle. Izu no kami. Also used the name Kano. The Ichihasama and Kano served as Osaki clan strategists. In the house's late-Tensho civil strife he sided with Ujiie Danjo Yoshitsugu.
+Osaki vassal. Lord of Masaka Castle. Izu no kami. Also used the name Kano. The Ichihasama and Kano served as Osaki strategists. In the late-Tensho civil strife he sided with Ujiie Yoshitsugu.
 @6272
-Osaki vassal. Lord of Sanchome Castle. The Ujiie are said to descend from Ujiie Saemon Shigesada, steward to Shiba Kanetomo. Retired to Sanchome Castle when his son Yoshitsugu became lord of Iwadeyama Castle.
+Osaki vassal. Lord of Sanchome Castle. The Ujiie are said to descend from Ujiie Shigesada, steward to Shiba Kanetomo. Retired to Sanchome when his son Yoshitsugu became lord of Iwadeyama Castle.
 @6274
 Osaki vassal. Lord of Iwadeyama Castle. In the Osaki civil strife he allied with Ibano Sohachiro as a leader of the anti-mainstream faction. Served Date Masamune after the fall, but soon died of illness.
 @6276
-Osaki vassal. Lord of Tsurudate Castle. The Kurokawa were Osaki kin but followed the Date. In the Osaki civil strife, however, they betrayed the Date for the Osaki and defeated Date Masamune's army.
+Osaki vassal. Lord of Tsurudate Castle. The Kurokawa were Osaki kin but followed the Date. In the Osaki civil strife, however, they betrayed the Date and defeated Date Masamune's army.
 @6278
 Osaki vassal. Lord of Shikama Castle. Famed for valour and wit. In the Osaki civil strife he defended Nakaniida Castle on lord Yoshitaka's orders and beat back the invading Date army.
 @6280
-Osaki vassal. Lord of Nakaniida Castle. In the Osaki civil strife he held his castle and, with divine tactics and command, drove off Date Masamune's army. Praised as a great captain among Osaki samurai-generals.
+Osaki vassal. Lord of Nakaniida Castle. In the Osaki civil strife he held his castle and, with divine tactics, drove off Date Masamune's army. Praised as a great captain among Osaki generals.
 @6282
 Osaki vassal. Lord of Niita Castle. Page to Yoshitaka. Among the handsomest youths in the house, he vied for favour with fellow page Ibano Sohachiro, which touched off the Osaki civil strife.
 @6284
@@ -667,13 +667,13 @@ Soma vassal. Styled Suruga. Senior retainer who served five Soma heads. Also lan
 @6300
 Soma vassal. The Sato were once Iwaki vassals but joined the Soma under Yoshinobu. Served as army magistrate but lost his lands to the slander of Koori Samanosuke and died of illness in despair.
 @6302
-Soma vassal. Son of Yoshinobu. Lord of Kosai Castle. In battle with the Date he killed Koori Samanosuke, who had come as reinforcement, avenging his father. Soon joined the Date. Later died at the Battle of Sanuma.
+Soma vassal. Son of Yoshinobu. Lord of Kosai Castle. In battle with the Date he killed Koori Samanosuke, avenging his father. Soon joined the Date. Later died at the Battle of Sanuma.
 @6304
 Soma vassal. Succeeded when his father Tanetuji died fighting the Date. At Sekigahara he arranged for Date Masamune to pass through Soma land, which saved his house from dispossession.
 @6306
 Lord of Oshu Odate Castle. In the Date civil war (Tenbun War) sided with Date Harumune, whose wife was his daughter. Often fought Satake Yoshiatsu. Skilled at waka.
 @6308
-Lord of Oshu Odate Castle. Eldest son of Date Harumune. Adopted by Iwaki Shigetaka and took the headship, inheriting the domain his adoptive father built. Invaded by the Satake, he was forced to submit.
+Lord of Oshu Odate Castle. Eldest son of Date Harumune. Adopted by Iwaki Shigetaka and inherited the domain his adoptive father built. Invaded by the Satake, he was forced to submit.
 @6310
 Lord of Oshu Odate Castle. Son of Chikataka. Joined Hideyoshi's Odawara campaign, won merit and had his lands confirmed, but soon after the Hojo surrender he died of illness in Kamakura.
 @6312
@@ -829,17 +829,17 @@ Iwaki vassal. The Shirado were Iwaki kin. With Shiga Kansai (Takeharu) often neg
 @6320
 Iwaki vassal. The Taketsunuki were kin of the Oshu Ishikawa gentry, but served the Iwaki as senior retainers. Acted as negotiator when the Iwaki mediated between the Satake and Shirakawa Yuki.
 @6322
-Head of the Shirakawa Yuki. Son of Akiyori. The house began with Sukehiro and sided with the Southern Court in the Nanbokucho era. Naotomo was a central figure of southern Oshu in the Eikyo War.
+Head of the Shirakawa Yuki. Son of Akiyori. The house began with Sukehiro, who sided with the Southern Court. Naotomo was a central figure of southern Oshu in the Eikyo War.
 @6324
 Head of the Shirakawa Yuki. Son of Yoshitsuna. Put down civil strife, then fought the advancing Satake and gradually lost land. Allied with the Ashina to resist, but soon went blind and died of illness.
 @6326
-Head of the Shirakawa Yuki. Eldest son of Harutsuna. Inherited on his father's death, but was driven from his castle by vassals led by his guardian Komine Yoshichika. His descendants served the Akita domain.
+Head of the Shirakawa Yuki. Eldest son of Harutsuna. Inherited on his father's death, but was driven from his castle by vassals led by Komine Yoshichika. Descendants served Akita.
 @6328
-Lord of Oshu Komine Castle. Son of Akiyori (some say Yoshitsuna's). Expelled head Yoshiaki and took over the Shirakawa Yuki. Beaten by Satake Yoshishige, he adopted Yoshishige's son Yoshihiro and retired.
+Lord of Oshu Komine Castle. Son of Akiyori. Expelled head Yoshiaki and took over the Shirakawa Yuki. Beaten by Satake Yoshishige, he adopted Yoshishige's son Yoshihiro and retired.
 @6330
 Shirakawa Yuki vassal. The Kawahigashida were Shirakawa Yuki kin who took the name of Kawahigashida village. Negotiated with the Date. After the fall served the Date, granted 300 koku.
 @6332
-Shirakawa Yuki vassal. Issued the covering letter for his lord Yoshitsuna's donation to Chikatsu Daimyojin. A descendant, Wachi Mino no kami, drove Yoshiaki from Shirakawa Castle and let Komine Yoshichika in.
+Shirakawa Yuki vassal. Issued the covering letter for his lord Yoshitsuna's donation to Chikatsu Daimyojin. A descendant, Wachi Mino no kami, drove Yoshiaki from Shirakawa Castle.
 @6334
 15th head of the Ashina. Put down the Inawashiro revolt, helped Date Tanemune's attack on the Kasai and fought the Iwaki and Shirakawa Yuki, acting in effect as Constable of Aizu.
 @6336
@@ -851,9 +851,9 @@ Shirakawa Yuki vassal. Issued the covering letter for his lord Yoshitsuna's dona
 @6342
 18th head of the Nikaido. Fought Ashina Moriuji but surrendered, giving his son Moritaka as hostage. Moritaka later became Ashina head, and with his help the Nikaido recovered strength.
 @6344
-18th head of the Ashina. Son of Nikaido Moriyoshi. Married Ashina Moriokio's widow. Allied with the Uesugi and Hojo against the Satake. Killed in Kurokawa Castle by an aide resentful over his waning favour.
+18th head of the Ashina. Son of Nikaido Moriyoshi. Married Ashina Moriokio's widow. Allied with the Uesugi and Hojo against the Satake. Killed in Kurokawa Castle by a resentful aide.
 @6346
-20th head of the Ashina. 2nd son of Satake Yoshishige. Adopted into the Shirakawa Yuki, then wed Moritaka's daughter and took the headship. Lost to Date Masamune at Suriagehara and fled to Hitachi.
+20th head of the Ashina. 2nd son of Satake Yoshishige. Adopted into the Shirakawa Yuki, then wed Moritaka's daughter and took the headship. Lost to Date Masamune at Suriagehara.
 @6348
 Ashina vassal. Passed the headship to his heir Moritane, but on his second wife's slander plotted to disinherit him and fought him. Later turned on the house, leading the Date van at Suriagehara.
 @6350
@@ -863,7 +863,7 @@ Ashina vassal. After Moritaka's death, put down the faction backing Date Masamun
 @6354
 Ashina vassal. Eldest son of Morizane. After his father fell at Suriagehara he held Tsugawa Castle against the Date, then surrendered. Soon dismissed as lord of the castle and went missing.
 @6356
-Ashina vassal. Grandson of Moriyuki (Ashina Morishige's son). Said to have disputed seating rank with Kanagami Morizane in 1576. Joined the Western Army at Sekigahara, lost his lands and served the Date.
+Ashina vassal. Grandson of Moriyuki. Said to have disputed seating rank with Kanagami Morizane in 1576. Joined the Western Army at Sekigahara, lost his lands and served the Date.
 @6358
 Ashina vassal. Son of Shunsuke. One of the Ashina's Four Elders. Styled Zushonosuke, lord of Oshu Funaoka Castle. Killed in 1574 fighting Tamura Kiyoaki's army at Fukuhara, Asaka.
 @6360
@@ -885,7 +885,7 @@ Ashina vassal. 2nd son of Hirata Tsunehiro. After the Ashina fell, became an aid
 @6376
 13th head of the Nihonmatsu Hatakeyama. Son of Shinjo Muranao, who took over the main line when Yoshiuji died young. Arranged peace when the Ashina and Tamura fought.
 @6378
-14th head of the Nihonmatsu Hatakeyama. Once submitted to Date Masamune, but after the meeting seized Masamune's father Terumune. Caught by Masamune's army, he died stabbing Terumune with him.
+14th head of the Nihonmatsu Hatakeyama. Once submitted to Date Masamune, but then seized Masamune's father Terumune. Caught by Masamune's army, he died stabbing Terumune with him.
 @6380
 Ashina vassal. 2nd son of Nihonmatsu Yoshikuni. Took over the Takatama house as lord of Takatama Castle. Refused Date vassal Katakura Kagetsuna's call to surrender, but fell outnumbered.
 @6382
@@ -903,7 +903,7 @@ Oshu gentry. Lord of Miharu Castle. Son of Takaaki. Took nearby Takakura Castle 
 @6394
 9th head of the Minato Ando. 3rd son of Chikasue. Took the headship on the death of his brother Tomosue, adopted by Ando Takasue. Wed the 6th daughter of Kakizaki Suehiro.
 @6396
-10th head of the Minato Ando. Eldest son of Shigesue. After his father died, uncle Chikasue drove him from Minato Castle to Toyoshima Castle. After Chikasue's death rebelled with the Tozawa, but failed.
+10th head of the Minato Ando. Eldest son of Shigesue. After his father died, uncle Chikasue drove him from Minato Castle. After Chikasue's death he rebelled with the Tozawa, but failed.
 @6398
 7th head of the Minato Ando. Son of Norisue. Succeeded his father, ranked a "Kinjosho" retainer by the Hosokawa steward. Sonless, adopted Shigesue, 3rd son of his son-in-law Chikasue.
 @6400
@@ -919,17 +919,17 @@ Dewa gentry. Son of Tomoyori. Moved from Asari village, Kai, to Hinai, Dewa, and
 @6410
 Dewa gentry. Lord of Jukko (Dokko) Castle. Eldest son of Norimori. Clashed with his brother Katsuyori, who schemed to submit to the Ando. Attacked by Ando forces guided by Katsuyori, he killed himself.
 @6412
-Dewa gentry. 2nd son of Norimori. Allied with the Ando to force his brother Noriyuki to suicide and became head. Later plotted revolt with the Tsugaru, so Ando Chikasue lured him to a banquet and killed him.
+Dewa gentry. 2nd son of Norimori. Allied with the Ando to force his brother Noriyuki to suicide and became head. Later plotted revolt with the Tsugaru, so Ando Chikasue killed him at a banquet.
 @6414
 Dewa gentry. Son of Katsuyori. Hid in Tsugaru after his father was murdered. Later governed Hinai as Ando intendant, but over unpaid military levies died suddenly in Osaka during a lawsuit.
 @6416
-16th head of the Tozawa. Lord of Kakunodate Castle. Eldest son of Hidemori. Inherited young on his father's death. Retired early and died at Ogawa Castle, Hitachi, where his grandson had been transferred.
+16th head of the Tozawa. Lord of Kakunodate Castle. Eldest son of Hidemori. Inherited young on his father's death. Retired early and died at Ogawa Castle, Hitachi.
 @6418
-17th head of the Tozawa. Lord of Kakunodate Castle. Eldest son of Michimori. Chronically ill, he passed the headship early to his brother Moriyasu and took vows. Later returned to lay life as Masashige's adopted son.
+17th head of the Tozawa. Lord of Kakunodate Castle. Eldest son of Michimori. Chronically ill, he passed the headship early to his brother Moriyasu and took vows. Later returned to lay life.
 @6420
 18th head of the Tozawa. Lord of Kakunodate Castle. 3rd son of Michimori. Bold campaigns built the Tozawa's largest domain. Nicknamed "Yasha Kuro", yet said to have been merciful too.
 @6422
-20th head of the Tozawa. Lord of Kakunodate Castle. Son of Moriyasu by a concubine. Inherited on uncle Mitsumori's death. Took the Uesugi's Sakata Castle at Sekigahara; guarded Odawara Castle at Osaka.
+20th head of the Tozawa. Lord of Kakunodate Castle. Son of Moriyasu by a concubine. Inherited on uncle Mitsumori's death. Took the Uesugi's Sakata Castle at Sekigahara.
 @6424
 Tozawa vassal. 3rd son of 14th head Yukimori. Styled Awa no kami, lived at Kodate. Later adopted Moroshige (eldest son of nephew Michimori), who had taken Buddhist vows.
 @6426
@@ -939,7 +939,7 @@ Tozawa vassal. Lord of Dewa Tomaki Castle. At Sekigahara marched with Mogami Yos
 @6430
 12th head of the Onodera. Eldest son of Yasumichi. Went to Kyoto to serve the shogunate, but returned and inherited on his father's death. Later caught up in a power struggle and killed by his vassals.
 @6432
-13th head of the Onodera. Eldest son of Koremichi. After his father's death sheltered by the Daihoji, then killed enemies including Yokote Mitsumori and returned to Yokote Castle, bringing the Onodera to their peak.
+13th head of the Onodera. Eldest son of Koremichi. After his father's death sheltered by the Daihoji, then killed enemies including Yokote Mitsumori and retook Yokote Castle, raising the clan.
 @6434
 14th head of the Onodera. 2nd son of Kagemichi. Joined Hideyoshi's Odawara campaign and had his lands confirmed. Ignored Tokugawa's call to march at Sekigahara and was dispossessed after the war.
 @6436
@@ -949,7 +949,7 @@ Onodera vassal. Lord of Sakenobe Castle. Son of Sadatsuna. Lost to Mogami Yoshia
 @6440
 Onodera vassal. Lord of Yokote Castle. In 1546 rose with Kanazawa Kinjobo and killed his lord Koremichi. Later killed by Onodera Terumichi, Koremichi's eldest son.
 @6442
-Dewa gentry. Lord of Hondo Castle. Son of Tomochika. Joined Hideyoshi's Odawara campaign and had his lands confirmed. In the Korean campaign served under Maeda Toshinaga at Nagoya Castle, Hizen.
+Dewa gentry. Lord of Hondo Castle. Son of Tomochika. Joined the Odawara campaign and had his lands confirmed. In the Korean campaign served under Maeda Toshinaga at Nagoya Castle.
 @6444
 Dewa gentry. Joined Hideyoshi's Odawara campaign and had his lands confirmed. Guarded Nagoya Castle, Hizen, in the Korean campaign. Fought at Sekigahara and Osaka, later holding Dewa Honjo (20,000 koku).
 @6446
@@ -957,11 +957,11 @@ Dewa gentry. Son of Sumiuji. The Daihoji began when founder Muto Ujihira became 
 @6448
 Dewa gentry. Son of Kuro (Masauji's brother). Fought the Sunagoe (Daihoji cadet) often; in 1532 his seat Tsurugaoka Castle was burned and he moved his base to Oura Castle.
 @6450
-Dewa gentry. Lord of Oura Castle. Constant warfare and neglect of government made his people hate him as the "wicked lord". Killed himself after vassal Maemori Kurando, allied with Mogami Yoshiaki, rebelled.
+Dewa gentry. Lord of Oura Castle. Constant warfare and neglect of government made his people hate him as the "wicked lord". Killed himself after vassal Maemori Kurando rebelled.
 @6452
 Dewa gentry. Lord of Oura Castle. Inherited on his brother Yoshiuji's death. Adopted Uesugi vassal Honjo Shigenaga's 2nd son to tie the Uesugi closer, but Mogami Yoshiaki attacked and he killed himself.
 @6454
-2nd son of Honjo Shigenaga. Adopted by Daihoji Yoshioki and took the Daihoji with Uesugi Kagekatsu's backing. Exiled to Yamato for suspected incitement of an uprising, pardoned, served the Uesugi.
+2nd son of Honjo Shigenaga. Adopted by Daihoji Yoshioki and took the Daihoji with Uesugi Kagekatsu's backing. Exiled to Yamato for suspected incitement of an uprising, later pardoned.
 @6456
 Daihoji vassal. First called Maemori Kurando. Allied with Mogami Yoshiaki, rebelled and killed his lord Yoshiuji. Governed Shonai on Yoshiaki's orders, but fought Honjo Shigenaga and died.
 @6458
@@ -983,7 +983,7 @@ Mogami vassal. Lord of Shimizu Castle. Adopted Yoshichika, 3rd son of his lord Y
 @6474
 3rd son of Mogami Yoshiaki. Said to be born the same year as his brother Ieshika. Adopted by Shimizu Yoshiuji. Fell out with his brother and killed himself when attacked by Ieshika's men.
 @6476
-4th son of Mogami Yoshiaki. After brother Ieshika died, backed over nephew Yoshitoshi as head, touching off the Mogami succession dispute and the house's dispossession. Later an elder of Mito Tokugawa.
+4th son of Mogami Yoshiaki. After brother Ieshika died, backed over nephew Yoshitoshi as head, touching off the Mogami succession dispute and dispossession. Later an elder of Mito Tokugawa.
 @6478
 Mogami vassal. In the Tenbun War went out as deputy for his lord Yoshimori. In the succession dispute, though gravely ill, persuaded Yoshimori to pass the headship to Yoshiaki.
 @6480
@@ -997,12 +997,12 @@ Mogami vassal. Close aide of Yoshiaki, of whom it was said "no foe, however stro
 @6488
 Mogami vassal. Lord of Yuzawa Castle. At Sekigahara, attacked by the Onodera, he fought alone and held the castle. His fief of 48,000 koku was the largest among Mogami vassals.
 @6490
-Mogami vassal. Styled Inaba no kami. Began a canal weir to draw Akagawa water, but it was halted when the house was dispossessed and he was placed in Doi Toshikatsu's custody. Finished later as "Inaba Weir."
+Mogami vassal. Styled Inaba no kami. Began a canal weir to draw Akagawa water, but it was halted when the house was dispossessed. Finished later as "Inaba Weir."
 @6492
 Mogami vassal. First served the Tendo, then made peace on condition his eldest son Yasumitsu wed Yoshiaki's daughter Matsuo. A man of great strength and valour; Yoshiaki secretly feared him.
 @6494
 Mogami vassal. When Date Harumune and Terumune fell out, went to the Date as envoy urging reconciliation. At the Mogami-Date reconciliation meeting, acted as deputy for his lord Yoshiaki.
 @6496
-14th head of the Date. Won the Oshu Commissioner post and expanded his domain by marriage diplomacy. Clashed with heir Harumune over placing 3rd son Sanemoto in the Uesugi, causing the Tenbun War.
+14th head of the Date. Won the Oshu Commissioner post and expanded his domain by marriage diplomacy. Clashed with heir Harumune over placing a son in the Uesugi, causing the Tenbun War.
 @6498
 15th head of the Date. Eldest son of Tanemune. Fought his father in the Tenbun War, then took the headship once it ended. Like his father used marriage diplomacy to secure the Date's standing.
