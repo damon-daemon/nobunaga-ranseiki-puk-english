@@ -123,6 +123,9 @@ plain-text README.txt. The disc image itself is never packaged.
 
 ## Known issues
 
+- Note on the **Princess Cap** option (姫登場制限): princesses appear with either setting.
+  It only limits how many daughters your own daimyo has; **None** gives you many more.
+
 - **Not every screen has been seen yet**: the results of a won battle (castle capture,
   prisoners), the Mission Complete screen, and the province markers of the Move command
   have not been checked and may show squeezed or cut labels. Reports with a screenshot

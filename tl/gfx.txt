@@ -308,7 +308,7 @@ MAINCG.494	Difficulty
 MAINCG.495	Tutorial
 MAINCG.496	Custom Officers
 MAINCG.497	AI Type
-MAINCG.498	Princess Limit
+MAINCG.498	Princess Cap
 MAINCG.499	Prisoners
 MAINCG.500	Messages
 MAINCG.501	Animation
