@@ -43,107 +43,107 @@ Ikkyu Sojun
 @9043
 Ninagawa Chiun
 @9045
-Chingisu Han
+Genghis Khan
 @9047
-Fubirai Han
+Kublai Khan
 @9049
-Yaritsu Sozai
+Yelu Chucai
 @9051
-Maruko Poro
+Marco Polo
 @9053
-Kaku Kan
+Guo Kan
 @9055
-Yuriusu Kaesaru
+Julius Caesar
 @9057
-Sharuru Varowa
+Charles Valois
 @9059
-Jannu Daruku
+Joan of Arc
 @9061
-Jiru Dore
+Gilles de Rais
 @9063
-Robin Fuddo
+Robin Hood
 @9065
-Ryu Bi
+Liu Bei
 @9067
-Shokatsu Ryo
+Zhuge Liang
 @9069
-Kan U
+Guan Yu
 @9071
-Cho Hi
+Zhang Fei
 @9073
-Cho Un
+Zhao Yun
 @9075
-Ko Chu
+Huang Zhong
 @9077
-Ba Cho
+Ma Chao
 @9079
-Jo Sho
+Xu Shu
 @9081
-Ho To
+Pang Tong
 @9083
-So So
+Cao Cao
 @9085
-Kaku Ka
+Guo Jia
 @9087
-Kako Ton
+Xiahou Dun
 @9089
-Kako En
+Xiahou Yuan
 @9091
-Jun Iku
+Xun Yu
 @9093
-Shiba I
+Sima Yi
 @9095
-Ten I
+Dian Wei
 @9097
-Son Saku
+Sun Ce
 @9099
-Son Ken
+Sun Quan
 @9101
-Shu Yu
+Zhou Yu
 @9103
-Riku Son
+Lu Xun
 @9105
-Ro Shuku
+Lu Su
 @9107
-Ryo Fu ???-198
+Lu Bu ???-198
 @9109
-Kan Nei
+Gan Ning
 @9111
-Cho Sho
+Zhang Zhao
 @9113
 Ashiya Doman
 @9115
 Kashin Koji
 @9117
-Jon Ketchio
+John Lackland
 @9119
-Ryu Zen
+Liu Shan
 @9121
 Fujiwara Hidesato
 @9123
 Abe Seimei
 @9125
-Yaritsu Kyuka
+Yelu Xiuge
 @9127
-Chimuru Bekku
+Timur Beg
 @9129
-Wiru Woresu
+William Wallace
 @9131
-Don Fan
+Don Juan
 @9133
-Bado Zabbai
+Bat Zabbai
 @9135
 Minamoto Yoshitsune
 @9137
 Musashibo Benkei
 @9139
-Arutan Han
+Altan Khan
 @9141
-Cho Kyosei
+Zhang Juzheng
 @9143
-Seki Keiko
+Qi Jiguang
 @9145
-Aishingyoro Nuruhachi
+Aisin Gioro Nurhaci
 @9147
 Ashikaga Takauji
 @9149
